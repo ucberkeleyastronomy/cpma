@@ -1,0 +1,467 @@
+<HTML>
+<HEAD>
+<TITLE>CP Ma's Astro 228</TITLE>
+</HEAD>
+
+<BODY BGCOLOR=FFFF99 LINK=000066 VLINK=#FF0000>
+
+<TABLE CELLSPACING=0 CELLPADDING=0 BORDER=0>
+<TR>
+<TD WIDTH=640 COLSPAN=2><IMG SRC=../title_top.gif></TD>
+</TR>
+<TD><IMG SRC=../title_bot.gif></TD>
+</TR>
+
+
+<TD WIDTH=1800 VALIGN=top>
+<FONT FACE="Arial,Sans-Serif" >
+
+<center>
+<br> <b> <font size=+2>  Physics/Astronomy 228
+<br>  Extragalactic Astronomy and Cosmology
+<br>   (Fall 2003) </font></b>
+</center>
+
+<P><B><font color="#000099">
+  </font></B>
+
+<P><B><font color="#000099">
+If you are interested in learning more about cosmology,
+check out the seminar course Astro 250 (spring 2004) <blink> 
+<A HREF="http://astro.berkeley.edu/~cpma/250"> website </a> </blink>.
+Feel free to email me your suggestions for particular topics 
+that you'd like to learn. </font></B>
+<P><DL>
+
+<P><B><font color="#000099">Class Report Assignments:</font></B>
+<P>
+
+<DT><DD> 1. <b> Joe Converse </b> -- 
+           Distance: deceleration parameter q_0; supernovae.
+<A HREF="http://astron.berkeley.edu/~converse/cosmology/SNeIa_q0.htm">
+<b> Talk slides </b>  </A>
+
+<DL>
+<DT><DD>
+    Original two papers: <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998AJ....116.1009R&db_key=AST&high=3c56026baa19333"> Riess et al. (1998) </A> ,
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999ApJ...517..565P&db_key=AST&high=3c56026baa19226"> Perlmutter et al. (1999) </A>
+
+<DT><DD> Highest redshift supernova:
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2001ApJ...560...49R&db_key=AST&high=3c56026baa08453"> Riess et al. (2001) </A>
+
+<DT><DD> Recent updates:
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0305008"> Tonry et al (2003) </A>
+
+<DT><DD> Recent review talk by our own Alex:
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307139"> astroph/0307139</A>
+</DL>
+
+<DT><DD> 2. <b> Lindley Winslow </b> -- Distance: Hubble parameter H_0; 
+      Cepheid variable stars.
+<A HREF="http://socrates.berkeley.edu/~lwinslow/cosmology/hubble.html">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD>
+   Final HST Key Project paper: 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2001ApJ...553...47F&db_key=AST&high=3c56026baa24366"> Freedman et al. (2001) </A>
+</DL>
+
+<DT><DD> 3. <b> Erin Quealy </b> -- Big bang nucleosynthesis: deuterium, helium, 
+lithium, Omega_baryon
+
+<DL>
+<DT><DD>
+   Old review paper by Schramm and Turner (1998)
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998RvMP...70..303S&db_key=AST&high=3c56026baa06645"> Reviews of Modern
+Physics, 70, 303 </A>
+
+<DT><DD>
+   Less old review paper by Olive, Steigman, Walker (2000)
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2000PhR...333..389O&db_key=AST&high=3c56026baa25721"> Physics Reports, 333, 389 </A>.
+
+<DT><DD>
+   Recent review talk by Steigman
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307244"> astroph/0307244 </A>
+
+</DL>
+
+<DT><DD> 4. <b> Mike Erikson </b> -- Age of the universe: t_0. 
+<A HREF="http://socrates.berkeley.edu/~jmeriksn">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD> 
+    Ned Wright's <A HREF="http://www.astro.ucla.edu/~wright/age.html">
+tutorial page </A>
+
+</DL>
+
+
+<DT><DD> 5. <b> Robert Rohde </b> -- Cold dark matter: how to detect it?
+<A HREF="http://www.robertrohde.com/class/Phys228">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD>
+   Latest WIMP limits from CDMS team (as of June 2003)
+<A HREF="http://xxx.lanl.gov/abs/hep-ex/0306001"> hep-ex/0306001 </A>
+
+<DT><DD>
+   Latest WIMP limits from EDELWEISS team (as of June 2003)
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0306233"> astro-ph/0306233 </A>
+
+<DT><DD>
+   Latest WIMP "detection" from DAMA team (as of July 2003)
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307403"> astro-ph/0307403 </A>
+
+<DT><DD>
+   Brief <A HREF="http://xxx.lanl.gov/abs/hep-ph/0210370"> review </A> of WIMPs and axions by Kamionkowski
+
+<DT><DD>
+   A 
+<A HREF="http://www.to.infn.it/~giunti/NU/Dark_Matter"> collection </A>
+of experimental and theory papers 
+
+</DL>
+
+<DT><DD> 6. <b> Steve Oliver </b> -- Hot dark matter: solar neutrinos; MSW effects
+
+<DT><DD> 7. <b> Dan Dwyer </b> -- Hot dark matter: atmospheric and supernova neutrinos
+<A HREF="http://128.32.210.35/228/neutrinosOct2003">
+<b> Talk slides </b> </A>
+
+
+<DL>
+<DT><DD>
+   John Bahcall's 
+<A HREF="http://www.sns.ias.edu/~jnb"> website </A>
+</DL>
+
+<DT><DD> 8. <b> Linda Strubbe </b> -- Baryonic dark matter: microlensing; MACHOs 
+<A HREF="http://astron.berkeley.edu/~linda/MACHO">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD>
+   MACHO team <A HREF="http://wwwmacho.mcmaster.ca"> website </A>
+<DT><DD>
+   OGLE team <A HREF="http://bulge.princeton.edu/~ogle"> website </A>
+</DL>
+
+<DT><DD> 9. <b> Ken Tatebe </b> -- Strong gravitational lensing: multiple quasars
+<A HREF="http://socrates.berkeley.edu/~tatebe/sl">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD>
+  <A HREF="http://xxx.lanl.gov/abs/astro-ph/9606001">  Lecture notes </A>
+by Narayan and Bartelmann
+
+<DT><DD>
+   Current List of multiply-lensed systems:  <A HREF="http://cfa-www.harvard.edu/castles"> CASTLES </A>
+
+<DT><DD>
+   <A HREF="http://www.jb.man.ac.uk/research/gravlens/index.html"> 
+   CLASS lensing survey </A>
+</DL>
+
+<DT><DD> 10. <b> Arman Cingoz </b> -- Weak gravitational lensing 
+<A HREF="http://socrates.berkeley.edu/~acingoz">
+<b> Talk slides </b> </A>
+
+<DL>
+<DT><DD>
+  <A HREF="http://www.mpa-garching.mpg.de/Lenses/WeakLens.html">  
+Lecture notes </A> by Bartelmann and Schneider
+
+</DL>
+
+<DT><DD> 11. <b> Chris Herdman </b> -- Cosmic microwave background: primary anisotropy
+<A HREF="http://socrates.berkeley.edu/~herdman/CMB.htm">
+<b> Talk slides </b> </A>
+
+<DT><DD> 12. <b> Tom Plagge </b> -- Cosmic microwave background: Sunyaev-Zel'dovich effects
+<A HREF="http://bolo.berkeley.edu/~tplagge/c228">
+ <b> Talk slides </b>  </A>
+
+<DL>
+<DT><DD> 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0208192"> Review article (2002) </A> by
+Carlstrom et al.
+
+<DT><DD> 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/9808050"> Review article (1999) </A> by
+Birkinshaw
+</DL>
+
+
+<DT><DD> 13.  <b> Yuki Takahashi </b> -- Cosmic microwave background: polarization
+<A HREF="http://panic.millennium.berkeley.edu/~yukimoon/CMBpol">
+ <b> Talk slides </b>  </A>
+
+<DL>
+<DT><DD> 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/9904102"> 
+Lecture notes </A> by Arthur Kosowsky
+</DL>
+
+<DT><DD> 14. <b> Katie Peek </b> -- Galaxy surveys/Large scale structure of the universe <A HREF="http://astro.berkeley.edu/~kpeek/cosmology/galaxystructure.htm">
+ <b> Talk slides </b>  </A>
+<DL>
+<DT><DD> 
+<A HREF="http://www.sdss.org"> Sloan Digital Sky Survey </A>
+</DL>
+
+<DT><DD> 15. <b> Nia Imara </b> -- Gravitational waves: sources and detection.
+<A HREF="http://astron.berkeley.edu/~imaran/cosmology1.html"> 
+ <b> Talk slides </b>  </A>
+
+<DL>
+
+<DT><DD>
+<A HREF="http://www.nobel.se/physics/laureates/1993/presentation-speech.html">
+The Hulse-Taylor Pulsar: </A> first indication for gravitational radiation
+
+<DT><DD> 
+<A HREF="http://www.ligo.caltech.edu"> LIGO experiment </A>
+
+<DT><DD> 
+<A HREF="http://lisa.jpl.nasa.gov"> LISA satellites </A>
+</DL>
+
+<DT><DD> 16. <b> Miguel Daal </b> -- 
+Tests of general relativity.  Measuring the cosmological constant
+in a lab?  
+<A HREF="http://cosmology.berkeley.edu/~miguel/GravityEtCetera/GravityPages/ProjectNavigatorFrameset.html">
+ <b> Talk slides </b>  </A>
+
+<DL>
+<DT><DD> <A HREF="http://einstein.stanford.edu"> Gravity Probe B </A>
+(to be launched from Vandenberg Air Base at 5:52pm December 6 2003)
+(Nov 19:  Launch date delayed to "fix a problem with one of the
+spacecraft's electronic boxes"!)
+
+<DT><DD>
+<A HREF="http://www.pma.caltech.edu/Courses/ph136/yr2002/chap26/0226.1.pdf">
+Lecture Notes </A> on tests of GR by Kip Thorne
+
+<DT><DD>
+<A HREF="http://xxx.lanl.gov/abs/gr-qc/9811036"> Lecture Notes </A> on tests 
+of GR by Clifford Will
+</DL>
+
+<DT><DD> 17. <b> Jason Bowen </b> -- Cosmological defects: strings, monopoles,
+Borg cubes
+<A HREF="http://socrates.berkeley.edu/~jdbowen/cosmic/cosmic.htm">
+ <b> Talk slides </b>  </A>
+
+<DL>
+<DT><DD>
+<A HREF="http://www.damtp.cam.ac.uk/user/gr/public/cs_home.html"> Cambridge
+website </A>
+</DL>
+
+<DT><DD> 18. <b> Johannes Muelmenstaedt </b> -- Baryon asymmetry:
+Sakharov conditions.  Any anti-galaxies out there?
+<A HREF="http://www-cdf.lbl.gov/~jmuelmen/www">
+ <b> Talk slides </b>  </A>
+
+<DT><DD> 19. Galaxy clusters: how much do they weigh? how many are there?
+optical, X-ray properties
+
+<DT><DD> 20. <b> Shirley Ho </b> -- Reionization of the universe: first stars, the "dark ages", the Gunn-Peterson effect
+
+
+</DL>
+
+
+<br>
+
+<A HREF="http://home.fnal.gov/~dodelson/errata.html"> <b> Errata to Dodelson's 
+textbook </b> </A>:  Let me know if you catch any.
+
+<br>
+<br>
+<b><font color="#000099">
+<A HREF="ps1.ps">Problem Set 1 (due Wed 9/10)</a></font></b> 
+<br>
+
+<b><font color="#000099">
+<A HREF="ps2.ps">Problem Set 2 (due Wed 9/17)</a></font></b> 
+<br>
+
+<b><font color="#000099">
+<A HREF="ps3.ps"> Problem Set 3 (due Wed 9/24)</a></font></b> 
+
+Readings: <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998AJ....116.1009R&db_key=AST&high=3c56026baa19333"> Riess et al. (1998) </A> ,
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999ApJ...517..565P&db_key=AST&high=3c56026baa19226"> Perlmutter et al. (1999) </A>.
+
+Some students did not get the luminosity distance part quite right.
+Here is a <A HREF="lum.ps"> detailed solution </a> by Evan Levine
+
+<br>
+
+<b><font color="#000099">
+<A HREF="ps4.ps"> Problem Set 4 (due Wed 10/1)</a></font></b> 
+
+Review papers:
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998RvMP...70..303S&db_key=AST&high=3c56026baa06645"> Schramm & Turner (1998) </A>, 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2000PhR...333..389O&db_key=AST&high=3c56026baa25721"> Olive et al. (2000) </A>.
+
+
+<br>
+
+<b><font color="#000099">
+<A HREF="ps5.ps"> Problem Set 5 (due Mon 10/13) </a></font></b> 
+Readings: <A HREF="http://xxx.lanl.gov/pdf/hep-ph/0210370"> hep-ph 0210370 </A>
+<br>
+
+<b><font color="#000099">
+<A HREF="ps6.ps"> Problem Set 6 (due Wed 10/22) </a> </font></b> 
+Readings: Ch 7.1-7.2 of Dodelson; <A HREF="http://astron.berkeley.edu/~jrg/ay202/node8.html">
+Graham's notes on "Dynamics of Ideal Fluids"  </A>
+<br>
+
+<b><font color="#000099">
+<A HREF="ps7.ps"> Problem Set 7 (due Mon 11/3) </a> </font></b> 
+Readings: finish Ch 7 "Inhomogeneities" of Dodelson</A>
+<br>
+
+<b><font color="#000099">
+<A HREF="ps8.ps"> Problem Set 8 (due Wed 11/12) </a> </font></b> 
+Readings: Ch 4 "The Boltzmann Equations" of Dodelson</A>
+<br>
+
+<b><font color="#000099">
+<A HREF="ps9.ps"> Problem Set 9 (due Mon 11/24) </a> </font></b> 
+Readings: Ch 6 "Initial Conditions" and Ch 8 "Anisotropies" of Dodelson</A>
+<br>
+
+<b><font color="#000099">
+<A HREF="ps10.ps">  Problem Set 10  (due Fri 12/5) </a> </font></b> 
+
+
+
+
+<br>
+<br>
+<b><font color="#000099">Instructor</font></b>: <A HREF="../index.html">
+Chung-Pei Ma </a><br>
+<b>Office</b>: 641B Campbell Hall <br>
+<b>Phone</b>: (510)642-4850 <br>
+<b>Fax</b>: (510)642-3411 <br>
+<b>Email</b>: cpma@astro.berkeley.edu <br>
+
+<br>
+
+<b><font color="#000099">Grader</font></b>:
+Evan Levine <br>
+<b>Office</b>: 753B Campbell Hall <br>
+<b>Phone</b>: (510)643-8592 <br>
+<b>Email</b>: elevine@astro.berkeley.edu <br>
+
+<br>
+
+<b><font color="#000099">Lectures:</font></b> MW 9:10-10:30am; Campbell 544
+
+<BR>
+<BR>
+
+<B><font color="#000099">Main Text:</font></B> 
+
+<DT><DD>Scott Dodelson "Modern Cosmology" (Academic Press 2003; QB981?)
+
+</DL>
+
+<BR>
+<BR>
+
+<B><font color="#000099">Supplementary Texts:</font></B> 
+
+<DT><DD>M. S. Longair "Galaxy Formation" (Springer-Verlag 1998; QB981.L846)
+
+<DT><DD> J. A. Peacock "Cosmological Physics" (Cambridge
+       University Press 1999; QB981.P37)
+
+<DT><DD>A. R. Liddle and D. Lyth "Cosmological Inflation and Large Scale 
+Structure" (Cambridge University Press 2000; QB991.I54L53)
+
+<br>
+<BR>
+
+<B><font color="#000099">Grading:</font></B> 
+<DT><DD> 2/3 Problem Sets 
+<DT><DD> 1/3 Report (on observational cosmology and parameter determination)
+
+
+<br>
+<br>
+<b><font color="#000099">
+<A HREF="sylla.ps">Printable Syllabus (postscript)
+</a></font></b> <br>
+
+
+<br>
+<P><B><font color="#000099">Course Content:</font></B>
+<P><DL>
+<DT><DD> 1. <B>The Smooth Universe</B>
+<DL>
+                                                     
+<DT><DD> Friedmann equation; equation of state
+<DT><DD> Radiation, matter, vacuum energy era
+<DT><DD> Evolution of H, Omega, scale factor; open, flat, closed models
+<DT><DD> Robertson-Walker metric
+<DT><DD> Kinematics: age, distance, angular size, etc
+
+<P></DL>
+<P><DT><DD> 2. <B>The Bright Side: Thermal History/Big Bang Nucleosynthesis</B>
+<DL>
+<DT><DD> Tour of the particle zoo
+<DT><DD> Thermodynamics of Fermi and Bose gases
+<DT><DD> The first 3 minutes in 5 frames
+<DT><DD> Light element abundance: helium, deuterium, lithium, baryon to photon ratio
+<DT><DD> Thereafter: radiation-matter equality; recombination; cosmic microwave
+		background
+<P></DL>                       
+<P><DT><DD> 3. <B>The Dark Side</B>
+<DL>
+<DT><DD> Evidence for dark matter
+<DT><DD> Cold dark matter: what is it? current experimental searches
+<DT><DD> Hot dark matter: neutrino background; mass limits
+       solar &amp; atmospheric neutrino problems; neutrino oscillations
+<DT><DD> Dark energy
+</DL>
+
+<P><DT><DD> 4. <B>The Lumpy Universe: Structure Formation Theory</B>
+<DL>
+<DT><DD> Jeans theory of gravitational instability:
+  evolution of density fields; baryonic Jeans mass
+<DT><DD> Full linear perturbation theory:
+ general relativistic and Boltzmann approach
+<DT><DD>  Statistics of perturbation fields: power spectrum, correlation functions, non-Gaussianity
+<DT><DD>  Fluctuations in the cosmic microwave background
+<DT><DD> Nonlinear gravitational collapse: analytical approximation;
+   numerical simulation
+</DL>
+
+<P><DT><DD> 5. <B>Very Early Universe</B>
+<DL>
+<DT><DD> Successes and problems of the standard Big Bang model
+<DT><DD> Phase transitions; Scalar fields; Equations of motion
+<DT><DD> Inflation: reheating; quantum fluctuations; Harrison-Zeldovich spectrum
+</DL>                                                 
+
+
+
+<P><DT><DD> 6. <B>Observational Cosmology</B> (selected topics/student projects)
+<DL>
+<DT><DD>  How to measure cosmological parameters?
+<DT><DD>  Special Topics: gravitational lensing; the Sunyaev-Zeldovich effects;
+galaxy clusters etc.
+</DL>
+
+</TABLE>
+</BODY>
+</HTML>	
+

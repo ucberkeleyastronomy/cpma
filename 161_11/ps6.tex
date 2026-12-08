@@ -1,0 +1,160 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+\pagestyle{empty}
+
+\begin{document}
+\noindent{Phys/Astro 161:  Relativistic Astrophysics and Cosmology}\hfill 
+March 11 2011
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 6}
+\bigskip
+\noindent\underline{\bf Due 5pm Friday March 18}
+
+\bigskip
+\vskip 20pt
+
+0.  \underline{\bf Reading}: Ch.~8 of Ryden
+%and ``Dark Matter'' fromParticle Reviews (linked at course website).
+%Optional: ``Neutrino Mass, Mixing, and Flavor Change''
+
+\vskip 20pt
+
+1. \underline{\bf $\Omega$ in Baryons}
+\bigskip
+
+In Problem Set 5, you calculated $\Omega_0$ in cosmic photons and neutrinos.  
+Let's look at baryons.
+\bigskip
+
+Show that $\Omega_{0,B}$, the contribution of baryons to the present-day
+density parameter, is related to the baryon-to-photon ratio
+$\eta\equiv n_B/n_\gamma$ by
+\begin{equation}
+        \Omega_{0,B}\,h^2 = \beta\,\eta \,.
+\end{equation}
+Calculate $\beta$ using your (correct) result (if you got it wrong, make
+sure to redo it; the correct value for today's photon number density is
+410.5 cm$^{-3}$).  Current measurements of light elemental abundances
+indicate $5.1\times 10^{-10}\le \eta \le 6.5\times 10^{-10}$ (95\% CL).
+What is the implied $\Omega_{0,B}$?  Is it large enough to make the
+universe flat?
+
+
+\vskip 20pt
+
+\noindent 2. \underline{\bf Weighing the Universe}
+
+\bigskip
+One of the primary goals of every galaxy survey is
+to measure the distribution of the luminosities of galaxies, which
+has been found to be well parameterized by the luminosity
+function
+\begin{equation}
+ \phi(L)dL = \phi_* \left( {L\over L_*}\right)^{\alpha} e^{-L/L_*}
+        d\left({L\over L_*}\right) \,,
+\end{equation}
+where $\phi(L)dL$ is the number density of galaxies with luminosity
+between $L$ and $L+dL$, and $\phi_*$, $L_*$, and $\alpha$ are
+parameters to be determined from galaxy surveys.
+
+\bigskip
+(a) Show that the luminosity density of galaxies, $j$, is related
+to $\phi_*$, $L_*$, and $\alpha$ by a simple algebraic expression.
+Derive this expression.  (Hint: If your answer contains an integral, you
+haven't tried hard enough.)
+
+\bigskip
+{\bf For all your answers below, don't assume a specific value for $h$;
+instead, make sure to keep track of factors of $h$.}
+
+\bigskip
+(b) The Sloan Digital
+Sky Survey gives $\phi_* = 0.015 h^3$ Mpc$^{-3}$,
+$\alpha=-1.1$, and $L_*= 1.2\times 10^{10} h^{-2} L_\odot$.
+Calculate $j$.  
+What fraction of this luminosity density is contributed by galaxies
+fainter than $L_*$? 
+
+\bigskip
+(c) The classical technique for quantifying the amount of dark vs.
+luminous matter is to determine the mass-to-light ratio, $M/L$ (in
+units of $M_\odot/L_\odot$).  Assuming the luminosity density from
+part (b) is representative for the universe (the Sloan survey covers a
+large volume, so this should be an OK assumption), calculate the value
+of $M/L$ (in units of $M_\odot/L_\odot$) required to close the
+universe (i.e. $\Omega_m=1$).
+
+\bigskip
+The value of $M/L$ is typically measured to be a few 10s in individual
+galaxies and a few 100s in galaxy clusters.  Is there enough
+dark matter to make $\Omega_m=1$?
+
+
+\vskip 22pt
+
+3. \underline{\bf The Milky Way's Dark Matter Halo}
+
+\bigskip
+
+The Milky Way's rotation curve
+is approximately a constant, $v(r) \sim 220$ km/s, for $5<r<20$ kpc,
+%where $v(r)$ is the circular velocity of
+%material in the milky way as a function of distance from the center $r$,
+
+This constant circular velocity cannot be explained by the observed
+distribution of luminous mass.  Instead, we propose that the Milky Way is
+embedded in a roughly spherical dark matter halo.
+
+\bigskip 
+
+(a) Calculate $M(r)$, the enclosed mass of the spherical dark matter halo
+as a function of $r$ in the range $5<r<20$ kpc, assuming the contribution
+from luminous matter is negligible.
+
+\bigskip 
+
+(b) Let us model the density profile of the dark matter halo with
+a simple power-law polynomial
+
+\begin{equation} 
+    \rho(r)=\rho_0\left(\frac{r}{r_0}\right)^n
+\end{equation}
+where $r_0=8$ kpc is the distance of the Sun from the center of the
+Milky Way.  Compute $\rho_0$ and $n$.
+
+\bigskip
+
+(c) What is the density of the dark matter halo in the neighborhood of the
+Sun? What is the ratio of this density to the critical density, $\rho_{c}$
+(assume $h=0.72$)?  Do you expect such a high value?
+
+\bigskip 
+
+(d) Could $\rho(r)$ maintain the same power-law behavior out to
+infinity?  Why or why not?  What does this imply about the behavior of
+$v(r)$ at large radius? 
+
+\bigskip 
+
+(e) Let us assume that the dark matter halo is made up of grains
+of mass $m_g$ moving at a speed $v\sim 220$ km/s.  How many dark matter
+grains would hit the Earth every second (leave your answer as a function of
+$m_g$)?
+
+\bigskip
+
+%(f) It is believed that a mass-extinction event occurs when an asteroid of
+%radius 10 km collides with the Earth.  Such a cataclysmic event is thought
+%to occur once every 100 million years.  If the dark matter grains were
+%of such a killer-asteroid size, how often would they impact the Earth?
+
+\end{document}

@@ -1,0 +1,122 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+\pagestyle{empty}
+
+\begin{document}
+\noindent{Phys/Astro 161: Relativistic Astrophysics and Cosmology}\hfill 
+February 7 2007
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 2}
+\bigskip
+\noindent\underline{\bf Due 5pm Thursday February 15}
+
+\vskip 20pt
+
+0.  {\bf Read Ch 3 and 7 of Ryden.}
+
+\vskip 20pt
+
+1. {\bf Hubble Diagram I: Distance vs. Redshift}
+\bigskip
+
+(a) Starting with the Robertson-Walker metric, show that for arbitrary
+$\Omega_{0,m}$ and $\Omega_{0,\Lambda}$ (ignoring radiation), 
+the comoving distance $r$ and redshift $z$ are related by
+\begin{equation}
+	r =|k|^{-1/2}\,  sinn\left\{ {c |k|^{1/2}\over H_0} \int_0^z 
+	{dz'\over \sqrt{	\Omega_{0,m} (1+z')^3 
+	+ \Omega_{0,\Lambda} +	(1-\Omega_{0,m}-\Omega_{0,\Lambda})(1+z')^2}}
+	\right\}\,,
+\end{equation}
+where $sinn=\sin$ for $k>0$, $sinn=\sinh$ for $k<0$, and $sinn$ is
+absent for $k=0$.
+
+
+\bigskip
+(b) For small redshift, expand the expression above and show that for
+all three cases of $k$,
+\begin{equation}
+	r = {c\over H_0} \left[ z -{1\over 2}(1+q_0)\,z^2 \right]
+		+ O(z^3)\,,
+\end{equation}
+where $q_0$ is the deceleration parameter.  As the next problem will
+show, this is the key equation used in the recent measurements of
+$q_0$.
+
+\vskip 20pt
+
+2. {\bf Hubble Diagram II: Type Ia Supernova}
+
+\bigskip
+(a) The {\it luminosity distance} $d_L$ of a light source at redshift
+$z$ is defined as
+\begin{equation}
+d_L(z) \equiv \left( {L\over 4\pi S} \right)^{1/2} \,,
+\end{equation}
+where $S$ is the flux received by the observer, and $L$ is the
+intrinsic luminosity of the source at $z$.  Explain why $d_L$ is
+related to the comoving distance $r$ by
+\begin{equation}
+	d_L=(1+z)\, r\,.
+\end{equation}
+
+\bigskip 
+(b) Astronomers often use a logarithmic scale, the {\it distance
+modulus} $\mu$, to measure distances.  The distance modulus is related
+to the luminosity distance by
+\begin{equation}
+	\mu \equiv 5\,\log_{10} {d_L \over 10\, {\rm parsec}}\,.
+\end{equation}
+Using eqs~(1),(4), and (5), make a plot of $\mu$
+vs. $z$ for three cosmological models:
+$(\Omega_{0,m},\Omega_{0,\Lambda}) =(0.29,0.71), (0.29,0.0),
+(1.0,0.0)$.  (Use $h=0.73$ from WMAP for the Hubble parameter.)
+
+\bigskip
+(c) The course website (click at ``Data'' after ``Problem Set 2'')
+lists $\mu$ and $z$ for 16 supernovae compiled from Tables 1 and 5
+of Riess et al (2004).  Add these data points to
+your plot.  Compare your plot to their Figure 4 and comment (e.g. are
+they similar?  If not, why not?).
+
+
+\vskip 20pt
+
+
+
+3. {\bf Weird Behavior of the Angular Diameter}
+\bigskip
+
+(a) The {\it angular diameter distance} $d_A$ is defined to be
+$d_A=D/\theta$, where $D$ is the physical size of an object and
+$\theta$ is its angular diameter (i.e. the angle subtended in the
+sky).  Explain why $d_A$ is related to the comoving radial distance
+$r$ by $ d_A = r/(1+z)$.
+
+\bigskip
+(b) For an object of physical size $D$ at redshift $z$, write down a
+general expression for its angular diameter as a function of $D$, $z$,
+$\Omega_{0,m}$, and $H_0$ (assume $\Omega_\Lambda=0$ for simplicity).
+Rewrite the formula so that the angular diameter is in units of $h$
+arcsec (where $H_0=100\,h$ km/s/Mpc) and $D$ in units of kpc.
+
+\bigskip
+(c) The physical size of the luminous part of a typical spiral galaxy
+is about 30 kpc.  On log-log scales, plot the angular diameter of such
+a galaxy versus redshift ($0.01 \le z \le 10$) for three values of
+$\Omega_{0,m}$: 0.3, 1, and 3.  Comment on any interesting features in
+your curves.  (Again assume $\Omega_\Lambda=0$.)
+
+
+\end{document}
+
+

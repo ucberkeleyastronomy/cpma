@@ -1,0 +1,136 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+\pagestyle{empty}
+
+\begin{document}
+\noindent{Phys/Astro 161: Relativistic Astrophysics and Cosmology}\hfill 
+February 2 2011
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 2}
+\bigskip
+\noindent\underline{\bf Due 5pm Friday February 11}
+
+\vskip 20pt
+
+0.  {\bf Read Ch 3, 6 and 7 of Ryden.}
+
+\vskip 20pt
+
+1. {\bf When did the Universe Start to Accelerate?}
+\bigskip
+
+(a) Starting with the equation for $\ddot{a}$, derive an expression for
+the redshift at which the deceleration turned into acceleration.  Your
+expression should contain only fundamental cosmological parameters at the
+present day such as $\Omega_{0,m}$, $\Omega_{0,\Lambda}$, $H_0$, $k$ etc.
+
+\bigskip
+
+(b) Compute this redshift for the currently favored cosmology: a flat
+Universe with $\Omega_{0,m}=0.27$, $\Omega_{0,\Lambda}=0.73$, and $H_0=72$ km/s/Mpc.
+
+\bigskip
+
+(c) Compute the redshift for the matter-$\Lambda$ equality time, which is
+defined to be the epoch at which the energy density in matter, $\rho_{m}$,
+is equal to that in the cosmological constant, $\rho_\Lambda$.  Comment on
+how this redshift is similar to or different from what you found in part (b).
+
+\bigskip
+
+(d) The cosmic microwave background data indicate that
+$\Omega_{0,m}+\Omega_{0,\Lambda}$ is close to one; the supernova data indicate
+that the universe is currently accelerating.  What is the bound on $\Omega_{0,\Lambda}$
+implied by these two statements?  
+
+
+\vskip 20pt
+
+
+2. {\bf Hubble Diagram I: Distance vs. Redshift}
+\bigskip
+
+(a) Starting with the Robertson-Walker metric, show that for arbitrary
+$\Omega_{0,m}$ and $\Omega_{0,\Lambda}$ (ignoring radiation), 
+the comoving distance $r$ and redshift $z$ are related by
+\begin{equation}
+	r =|k|^{-1/2}\,  sinn\left\{ {c |k|^{1/2}\over H_0} \int_0^z 
+	{dz'\over \sqrt{	\Omega_{0,m} (1+z')^3 
+	+ \Omega_{0,\Lambda} +	(1-\Omega_{0,m}-\Omega_{0,\Lambda})(1+z')^2}}
+	\right\}\,,
+\end{equation}
+where $sinn=\sin$ for $k>0$, $sinn=\sinh$ for $k<0$, and $sinn$ is
+absent for $k=0$.
+
+
+\bigskip
+(b) For small redshift, expand the expression above and show that for
+all three cases of $k$,
+\begin{equation}
+	r = {c\over H_0} \left[ z -{1\over 2}(1+q_0)\,z^2 \right]
+		+ O(z^3)\,,
+\end{equation}
+where $q_0$ is the deceleration parameter.  As the next problem will show,
+this is the key equation used in the measurements of $q_0$.
+
+\vskip 20pt
+
+3. {\bf Hubble Diagram II: Type Ia Supernova}
+
+\bigskip
+(a) The {\it luminosity distance} $d_L$ of a light source at redshift
+$z$ is defined as
+\begin{equation}
+d_L(z) \equiv \left( {L\over 4\pi S} \right)^{1/2} \,,
+\end{equation}
+where $S$ is the flux received by the observer, and $L$ is the
+intrinsic luminosity of the source at $z$.  Explain why $d_L$ is
+related to the comoving distance $r$ by
+\begin{equation}
+	d_L=(1+z)\, r\,.
+\end{equation}
+
+\bigskip 
+(b) Astronomers often use a logarithmic scale, the {\it distance
+modulus} $\mu$, to measure distances.  The distance modulus is related
+to the luminosity distance by
+\begin{equation}
+	\mu \equiv 5\,\log_{10} {d_L \over 10\, {\rm parsec}}\,.
+\end{equation}
+Using eqs~(1),(4), and (5), make a plot of $\mu$
+vs. $z$ for three cosmological models:
+$(\Omega_{0,m},\Omega_{0,\Lambda}) =(0.27,0.73), (0.27,0.0),
+(1.0,0.0)$.  (Use $h=0.72$ from WMAP for the Hubble parameter.)
+
+\bigskip
+(c) The course website (click at ``Data'' after ``Problem Set 2'')
+lists $\mu$ and $z$ for 16 supernovae compiled from Tables 1 and 5
+of Riess et al (2004).  Add these data points to
+your plot.  Compare your plot to their Figure 4 and comment (e.g. are
+they similar?  If not, why not?).
+
+
+
+
+
+
+
+
+\end{document}
+
+0. {\bf Will a closed Universe always recollapse?}
+
+You showed in the previous problem set that in the absence of a
+cosmological constant, a closed universe always recollapases eventually.
+Now let us allow a nonzero $\Omega_\Lambda$, and consider a more general cosmological model parameterized by $\Omega_{0,m}$, $\Omega_{0,\Lambda}$, $H_0$, and curvature $k$.
+
+(a) At what redshift 

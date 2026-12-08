@@ -1,0 +1,486 @@
+
+<HTML>
+<HEAD>
+<TITLE>CP Ma's Astro 161</TITLE>
+</HEAD>
+
+<BODY BGCOLOR=FFFFFF LINK=000099 VLINK=#3366cc>
+
+<TABLE CELLSPACING=0 CELLPADDING=0 BORDER=0>
+<TR>
+<TD WIDTH=940 COLSPAN=2><IMG SRC=../title_top.gif></TD>
+</TR>
+<TD><IMG SRC=../title_bot.gif></TD>
+</TR>
+
+
+<TD WIDTH=1800 VALIGN=top>
+<FONT FACE="Arial,Sans-Serif" >
+
+<center>
+<br> <b> <font size=+2>  Physics/Astronomy 161
+<br> Relativistic Astrophysics and Cosmology
+<br>   (Spring 2007) </font></b>
+</center>
+
+<p>
+<p>
+<font color=red><b>Announcements</b></font>:
+<DL>
+<DT><DD>
+<b>Week of April 22</b>:
+<P>Problem Set 9 posted below.  This is the last set.   
+Note the unusual due date.   
+
+<P>
+In-class presentation order: Every talk is <b>10 minutes</b>, strictly enforced.
+Make sure to practice and time it beforehand.  
+
+<P> <b>Office hours</b> to get feedback on your draft talk slides:
+<DL><DT><DD>
+CP Ma (in Campbell Hall 641B): 
+<DL>
+<DT><DD> 3-4:30pm Friday April 27
+<DT><DD> 3-4:30pm Monday April 30
+<DT><DD> 3-4:30pm Thursday May 3
+</DL></DL>
+
+<DL><DT><DD>
+Onsi (in Campbell Hall 715)
+<DL>
+<DT><DD> 4-5pm Tuesday May 1
+<DT><DD> 5-6pm Wednesday May 2
+(no regular sections next week)
+</DL></DL>
+
+<P>
+<b>Monday April 30 class</b>:
+<DL>
+<DT><DD> 
+1. <b>Lauren Anderson + Dylan Nelson</b>: Supermassive black holes at centers of galaxies
+<DL><DT><DD> 
+<A HREF="http://www.aoc.nrao.edu/~gcnews/gcnews/Vol.17/article2.shtml">
+Summary</A> of observational evidence for a supermassive black hole at the Galactic Center by Ghez 
+<DT><DD>
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307378">Summary</A> of 
+SMBH-galaxy formation by Haehnelt 
+</DL>
+
+
+<DT><DD> 
+2. <b>Kolen Cheung + Jeff Yen</b>:Gravity waves:  what sources produce them?  Binary black holes
+<DL><DT><DD>
+<A HREF="../250/bbr.pdf">Begelman et al</A> (1980): Supermassive black hole
+Binaries
+<DT><DD>
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0306439"> 
+Summary</A> of observational evidence for supermassive black hole binaries 
+by Komossa
+<DT><DD>
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2003ApJ...590..691W&amp;db_key=AST&amp;high=404bc0c04821828">
+Gravity wave predictions</A> by Wyithe and Loeb:
+"Low-Frequency Gravitational Waves from Massive Black Hole Binaries: 
+Predictions for LISA and Pulsar Timing Arrays"
+</DL>
+
+<DT><DD> 
+3. <b>Silvia Entradi + Damian Pitalua</b>: Gravity Probe B
+<DL><DT><DD> 
+Gravity Probe B <A HREF="http://einstein.stanford.edu">homepage</A>
+<DT><DD>
+<A HREF="http://www.nasa.gov/mission_pages/gpb/index.html">NASA site</A>
+</DL>
+
+<DT><DD> 
+4. <b>Paul Higgins + Joey Cheung</b>: Worm holes
+
+<P>
+<DT><DD> 
+5. <b>Roger Griffith + Rastika Prasad</b>: Formation of
+structure and the evolution of galaxy morphologies
+
+<P>
+6. <b>Matt Rocklin + Tristan Lewis</b>: Cosmological simulations:  N-body 
+
+<DL><DT><DD>
+Review by Bertschinger (1998): 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998ARA%26A..36..599B&amp;db_key=AST&am
+p;high=3c56026baa12271">
+Annual Review of Astronomy and Astrophysics, 36, 599 </A>
+<DT><DD>
+<A HREF="http://www.mpa-garching.mpg.de/NumCos">MPA Numerical Cosmology</A>
+</DL>
+</DL>
+
+<P>
+<b>Wednesday May 2 class</b>:
+
+<DL><DT><DD> 
+
+1. <b>Adam Harris + Brian Kearney</b>: Big Bang Nucleosynthesis:   how to measure the abundances of helium 4 and 
+lithium 7?
+
+<DL> <DT><DD> 
+<A HREF="bbn.pdf">
+Article</A> from Review of Particle Physics (2006)
+
+<DT><DD> Review by Steigman (2003)
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307244"> astro-ph/0307244 </A>
+
+<DT><DD> Older review by Schramm and Turner (1998) 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998RvMP...70..303S&db_key=AST&high=3c56026baa06645"> Reviews of Modern Physics, 70, 303   </A>
+</DL>
+
+<DT><DD> 
+2. <b>Andrew Hilton + Suneet Upadhyay</b>: Baryonic dark matter:  how to find them?  Micro-gravitational lensing
+<DL><DT><DD>
+   MACHO team <A HREF="http://wwwmacho.mcmaster.ca"> website </A>
+<DT><DD>
+   OGLE team <A HREF="http://bulge.princeton.edu/~ogle"> website </A>
+</DL>
+
+<DT><DD> 
+3. <b>Griffin Foster + Mark Wagner</b>: Mapping dark matter using gravitational lensing 
+
+<DL><DT><DD>
+  <A HREF="http://xxx.lanl.gov/abs/astro-ph/9606001">Lecture notes</A>
+by Narayan and Bartelmann
+<DT><DD>
+   Current list of multiply-lensed systems:  <A HREF="http://cfa-www.harvard.edu/castles"
+> CASTLES</A>
+<DT><DD>
+   <A HREF="http://www.jb.man.ac.uk/research/gravlens/index.html"> 
+   CLASS lensing survey</A>
+</DL>
+
+
+<DT><DD> 
+4. <b>Tyler Pritchard + David Kellogg</b>: Cold dark matter:  how to find them?   
+<DL><DT><DD>
+Cryogenic Dark Matter Search (CDMS) 
+<A HREF="http://cdms.berkeley.edu">website</A> 
+
+<DT><DD>
+   Latest WIMP limits from EDELWEISS team 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0605496">astro-ph/0605496</A>,
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0412061">astro-ph/0412061</A>
+
+<DT><DD>
+   WIMP "detection" from DAMA team 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0405282">astro-ph/0405282</A>,
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307403">astro-ph/0307403</A>
+
+<DT><DD> Gamma-ray telescopes <A
+HREF="http://www.mpi-hd.mpg.de/hfm/HESS/HESS.html">H.E.S.S.</A>: dark
+matter annihilation signatures
+</DL>
+
+<DT><DD> 
+5. <b>Nick Lee + Addison Huegel</b>: Hot dark matter:  massive neutrinos;  neutrinos from supernovae
+<DL><DT><DD>
+  <A HREF="http://nobelprize.org/physics/laureates/2002/public.html"> 2002
+   Nobel Prize</A> to Davis and Koshiba
+
+<DT><DD>
+   John Bahcall's neutrino <A HREF="http://www.sns.ias.edu/~jnb">website</A>
+
+<DT><DD> Underground experiments: <A
+HREF="http://www-sk.icrr.u-tokyo.ac.jp/doc/sk/index.html">SuperKamiokande</A>, <A HREF="http://www.sno.phy.queensu.ca">Sudbury Neutrino Observatory</A> (SNO)
+
+<DT><DD> <A HREF="http://snews.bnl.gov">SNEWS</A>: The SuperNova Early Warning System
+</DL>
+</DL>
+
+
+<P>
+<b>Monday May 7 class</b>:
+
+<P><DL>
+<DT><DD> 
+1. <b>Phillip Kahn + Shir Skolnik</b>: t_0:   How is the age of the Universe measured?  Dating white dwarfs, globular clusters etc.
+<DL><DT><DD> 
+    Ned Wright's <A HREF="http://www.astro.ucla.edu/~wright/age.html">
+tutorial page </A>
+</DL>
+
+
+<DT><DD> 
+2. <b>Tiffany Ussery + Ferah Munshi</b>:  H_0:  How is the Hubble parameter measured?   Parallax, Cepheids etc
+<DL><DT><DD>
+   Final HST Key Project paper on H_0: 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2001ApJ...553...47F&db_key=AST&high=3c56026baa24366"> Freedman et al. (2001) </A>
+<DT><DD>
+<A HREF="http://www.rssd.esa.int/hipparcos">
+Hipparcos Satellite </A> 
+</DL>
+
+
+<DT><DD> 
+3. <b>Eric Lopez + James Anderson</b>: q_0:  How is the acceleration of the Universe measured? 
+<DL> <DT><DD>
+  Original two papers: 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998AJ....116.1009R&db_key=AST&high=3c56026baa19333"> Riess et al. (1998)</A> , 
+<A 
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999ApJ...517..565P&db_key=AST&high=3c56026baa19226"> Perlmutter et al. (1999) </A>
+
+<DT><DD> Recent high-redshift supernova results:
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2004ApJ...607..665R&amp;db_key=AST&amp;high=4147d84cc507984"> Riess et al. (2004) </A>
+</DL>
+
+
+<DT><DD> 
+4. <b>Aga Czeszumska + Chao Feng</b>: CMB: secondary anisotropy: galaxy clusters; the Sunyaev-Zeldovich effect 
+<DL><DT><DD> 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2002ARA%26A..40..643C&amp;db_key=AST&amp;high=4147d84cc528137">
+Review article (2002) </A> by Carlstrom et al.
+
+<DT><DD> 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/9808050"> Review article (1999) </A> by
+Birkinshaw
+</DL>
+
+<DT><DD> 
+5. <b>Koki Takasaki + Lucas Parker</b>: CMB: polarization
+<DL><DT><DD> 
+Resuls from the <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2005ApJ...624...10L&amp;db_key=AST&amp;data_type=HTML&amp;format=&amp;high=43a86c681525217">
+DASI</A> and <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2004Sci...306..836R&amp;db_key=AST&amp;data_type=HTML&amp;format=">
+CBI</A> experiments
+
+<DT><DD> <A
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2003NewAR..4
+7..953C&amp;db_key=AST&amp;high=404bc0c04814894"> Observation summary
+article</A> by Carlstrom: "Status of CMB Polarization Measurements
+from DASI and Other Experiments"
+
+<DT><DD> 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999NewAR..43..157K&amp;db_key=AST&amp;high=4147d84cc527760">
+Lecture notes </A> by Kosowsky
+</DL>
+
+
+<DT><DD> 
+6. <b>Duncan Wold + James McBride</b>: Reionization: how do the first stars and galaxies reionize the
+neutral hydrogen and how to detect it?
+<DL>
+<DT><DD> <A HREF="http://xxx.lanl.gov/abs/astro-ph/0212555">
+Short review </A> by Madau: "The Era of Reionization"
+</DL>
+</DL>
+
+
+<P>
+<DT><DD>
+<br><b>Week of April 9</b>:
+<P>Problem Set 8 posted below.  Start early!  You are asked
+to write a 1-page outline of your presentation.  
+
+
+<P>
+<DT><DD>
+<br><b>Week of April 2</b>:
+<P>Problem Set 7 posted below.
+
+<P>
+<DT><DD>
+<br><b>Week of Mar 19</b>:
+<br>
+<br> Dear 161ers:
+<br><br>
+Below is a list of suggested presentation topics.
+Your tasks are: <br>
+<br>(1) Find a teammate in class. If you can't find one,
+let us know and we will pair you up.  
+<br>(2) Choose three topics from
+the list below.  If all of them look good, say so -- that will make our life easier.  If there is an order of preference among the three, say so too.
+<br>(3) Email both Onsi (onsi@berkeley.edu) and me (cpma@berkeley.edu)
+(1) and (2) above by <font color=red><b>5pm Thursday</b></font> this week.
+
+
+<br><br><b>Week of Mar 5</b>:
+<br>
+<br> Dear 161ers:
+<br> Unfortunately I am knocked out by the flu.  Prof-to-be Mike Boylan-Kolchin 
+will tell you all you need to know about Fermi and Bose statistics
+to understand the early universe.
+Barring more disasters, I will return on March 12.  
+Don't worry - we still have half a Hubble time left
+to get through the first 3 minutes of the Big Bang.    CP Ma
+
+
+<br><br><b>Week of Feb 26:</b>
+<br>
+<br> Dear 161ers:
+<br> I won't be able to make it to lectures
+this week due to a surgery last week.  Prof. Eliot Quataert has
+graciously agreed to step in and lecture on black holes this week.
+I look forward to seeing you all on Monday March 5.
+I promise to get through the first 3 minutes of creation
+within a Hubble time.     CP Ma
+
+<br><br><b>Week of Feb 19:</b>
+<br><br>
+No lecture on Mon Feb 19 -- Presidents' Day. 
+<br>No sections on Feb 20/21.
+<br>Go to lecture on Wed Feb 21.
+
+
+</DL>
+
+<p><br>
+<font color=red><b>Assignments</b></font>:
+<DL>
+<DT><DD>
+<b>Reading (by Monday Jan 29)</b>: Ch 1, Ch 2.1-2.3, Ch 4.1-4.3 of Ryden
+<br>
+<br>
+<b><A HREF="ps1.pdf">Problem Set 1</a> (due 5pm Thursday Feb 8)</b>
+<br><b>Reading:</b> Ch 5 and 6 of Ryden
+<br>
+<br>
+<b><A HREF="ps2.pdf">Problem Set 2</a> (due 5pm Tuesday Feb 20)</b>
+<br>
+<A HREF="riess_fig4.jpg">Fig 4</a> and 
+<A HREF="hstsn.data">data</a> from Tables 1 and 5 of <A
+HREF="http://www.journals.uchicago.edu/ApJ/journal/issues/ApJ/v607n2/59738/59738.html">
+Riess et al. (2004)</A>  
+<br><b>Reading:</b> Ch 3 and 7 of Ryden
+<br><b>Note the new due date!</b>  This is to give you time to learn how to
+generate plots and do a very simple numerical integration on the computer.  
+<br>This is the 21st century -- no hand-drawn plots, please!  
+<br>
+<br>
+<b><A HREF="ps3.pdf">Problem Set 3</a> (due 5pm Thursday March 1)</b>
+<br>
+<br>
+<b><A HREF="ps4.pdf">Problem Set 4</a> (due 5pm Thursday March 8)</b>
+<br><b>Reading:</b> 
+<A HREF="http://www.pma.caltech.edu/Courses/ph136/yr2004/0425.1.K.pdf">
+Ch 25 "Relativistic Stars and Black Holes"</A>
+of Blandford and Thorne's evolving textbook.
+<br>
+Optional: For those interested in learning more about GR,
+read 
+<A HREF="http://www.pma.caltech.edu/Courses/ph136/yr2004/0424.1.K.pdf">
+Ch 24 "Fundamental Concepts of General Relativity" </a>
+
+<br><br>
+<b><A HREF="ps5.pdf">Problem Set 5</a> (due 5pm Thursday March 15)</b>
+<br><b>Reading:</b> Ch 10 of Ryden
+
+<br><br>
+<b><A HREF="ps6.pdf">Problem Set 6</a> (due 5pm Thursday March 22)</b>
+
+<br><br>
+<b><A HREF="ps7.pdf">Problem Set 7</a> (due 5pm Thursday April 12)</b>
+<br><b>Reading:</b> Ch 8 of Ryden and 
+<A HREF="http://pdg.lbl.gov/2006/reviews/darkmatrpp.pdf">"Dark Matter"</A>
+from the Particle Reviews.  
+<br>Optional: 
+<A HREF="http://pdg.lbl.gov/2006/reviews/numixrpp.pdf">   
+"Neutrino Mass, Mixing, and
+Flavor Change"</A>  
+
+<br><br>
+<b><A HREF="ps8.pdf">Problem Set 8</a> (due 5pm Thursday April 19)</b>
+
+<br><br>
+<b><A HREF="ps9.pdf">Problem Set 9</a> (due 5pm Monday April 30,
+or noon Wednesday May 2 for students presenting on April 30)</b>
+
+
+</DL>
+
+<p>
+<br><br>
+<b><font color="#000099">Instructor</font></b>: <A HREF="http://astro.berkeley.edu/people/faculty/ma.html">Prof. Chung-Pei Ma</a><br>
+<b>Office</b>: Campbell Hall 641B<br>
+<b>Phone</b>: (510) 642-4850 <br>
+<b>Fax</b>: (510) 642-3411 <br>
+<b>Email</b>: cpma(at)berkeley.edu <br>
+<b>Office Hours</b>: Wednesday 4-5pm  April 11 Campbell 641B
+<br>
+<br>
+<b><font color="#000099">GSI</font></b>:
+Onsi Fakhouri <br>
+<b>Office</b>: Campbell Hall 715<br>
+<b>Email</b>: onsi(at)berkeley.edu<br>
+<br>
+
+<b><font color="#000099">Lectures:</font></b> MW 10:30-noon; Campbell 544
+<br>
+<br>
+
+<b><font color="#000099">Sections:</font></b> Tue 4-5pm (in Campbell 544) 
+or Wed 5-6pm (in Dwinelle 106).  You only have to go to one of them.
+
+<br>
+<br>
+
+
+<B><font color="#000099">Main Text:</font></B> 
+<DL>
+<DT><DD>Barbara Ryden "Introduction to Cosmology" (Addison Wesley; QB981.R93)
+<br>
+</DL>
+
+<BR>
+
+<b><font color="#000099">
+<A HREF="sylla.pdf">Printable Syllabus (pdf)
+</a></font></b>
+
+ <br>
+<BR>
+
+<P><B><font color="#000099">(Evolving and Expanding) Course Content:</font></B>
+<P><DL>
+<DT><DD> 1. <B>The Smooth Universe</B>
+
+<DL>
+<DT><DD>1.1 Homogeneity, isotropy, Hubble expansion [Ch 1,2]
+<DT><DD>1.2 Friedmann equation, equation of state, the density parameter [Ch 4]
+<DT><DD>1.3 Open, flat, closed models; radiation, matter, dark energy [Ch 5,6]
+<DT><DD>1.4 Rudiments of general relativity; the Robertson-Walker metric [Ch 3]
+<DT><DD>1.5 Age, time-redshift, distance-redshift, angular sizes [Ch 7]
+<P></DL>
+
+<P><DT><DD> 2. <B>Stuff in the Universe: the Bright Side</B>
+
+<DL>
+<DT><DD> Tour of the particle zoo
+<DT><DD> Thermodynamics of Fermi and Bose gases in an expanding universe
+<DT><DD> The longest 3 minutes of your life: creation of 
+light elements: helium, deuterium, lithium, baryon-to-photon ratio [Ch 10]
+<P></DL>
+
+<P><DT><DD> 3. <B>Stuff in the Universe: the Dark Side</B>
+<DL>
+<DT><DD> Evidence for dark matter and dark energy
+<DT><DD> What can they be? [Ch 8]
+</DL>
+
+<P><DT><DD> 4. <B>The Lumpy Universe</B>
+<DL>
+<DT><DD> Gravitational instability in a static vs expanding universe [Ch 12]
+<DT><DD> Growth of structures
+<DT><DD> Photon-baryon scattering; the cosmic microwave background [Ch 9]
+
+</DL>
+
+<P><DT><DD> 5. <B>The Baby Universe</B>
+<DL>
+<DT><DD> Successes and problems of the standard Big Bang model [Ch 11]
+<DT><DD> How to fix it?  Inflation 
+</DL>
+
+<P><DT><DD> 6. <B>Black Holes</B>
+<DL>
+<DT><DD> Why do we think they exist?
+<DT><DD> Black hole physics: Schwarzschild metric, event horizon, origin and growth of holes
+<DT><DD> Gravity waves
+</DL>
+
+</TABLE>
+<p><hr><address>April 2007</address>
+</BODY>
+</HTML>	

@@ -1,0 +1,440 @@
+<HTML>
+<HEAD>
+<TITLE>CP Ma's Astro 228</TITLE>
+</HEAD>
+
+<BODY BGCOLOR=FFFFFF LINK=000099 VLINK=#3366cc>
+
+<TABLE CELLSPACING=0 CELLPADDING=0 BORDER=0>
+<TR>
+<TD WIDTH=940 COLSPAN=2><IMG SRC=../title_top.gif></TD>
+</TR>
+<TD><IMG SRC=../title_bot.gif></TD>
+</TR>
+
+
+<TD WIDTH=1800 VALIGN=top>
+<FONT FACE="Arial,Sans-Serif" >
+
+<center>
+<br> <b> <font size=+2>  Physics/Astronomy 228
+<br>  Extragalactic Astronomy and Cosmology
+<br>   (Fall 2006) </font></b>
+</center>
+
+<p>
+<b><A HREF="ps1.pdf">Problem Set 1 (due Fri 9/15)</a></b>
+(<A HREF="ps1sol.pdf">Solutions</A>; courtesy of Brad Hagan) 
+<br>Reading: (1) Ch 1 of Dodelson; (2) Sec 19.1 of <A HREF="bigbang.pdf">
+Big Bang Cosmology </A> from
+<A HREF="http://pdg.lbl.gov"> the Review of Particle Physics</A>
+<br>
+
+<br><b><A HREF="ps2.pdf">Problem Set 2 (due Fri 9/22)</a></b> 
+(<A HREF="ps2sol.pdf">Solutions</A>)
+<A HREF="hstsn.data"> 
+<br>
+Data</A> from Tables 1 and 5 of <A
+HREF="http://www.journals.uchicago.edu/ApJ/journal/issues/ApJ/v607n2/59738/59738.html">
+Riess et al. (2004) </A>.  
+<br>Reading: <A
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998AJ....116.1009R&db_k
+ey=AST&high=3c56026baa19333">Riess et al. (1998)</A>, <A
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999ApJ...517..565P
+&db_key=AST&high=3c56026baa19226">Perlmutter et al. (1999)</A>.
+<br>
+
+<p>
+<b><A HREF="ps3.pdf">Problem Set 3 (due Fri 9/29)</a></b>
+(<A HREF="ps3sol.pdf">Solutions</A>)
+<br>Reading: (1) Ch 2 of Dodelson; (2) Sec 19.2 of <A HREF="bigbang.pdf">
+Big Bang Cosmology </A> 
+<br>
+
+<p>
+<b><A HREF="ps4.pdf">Problem Set 4</a> (due 5pm Fri 10/6 in Brad Hagan's
+mailbox, 6th floor mailroom, Campbell)</b> 
+(<A HREF="ps4sol.pdf">Solutions</A>)
+<br>Reading: (1) Ch 3 of
+Dodelson; (2) Sec 19.3 of <A HREF="bigbang.pdf"> Big Bang
+Cosmology</a>; (3) All of <A HREF="bbn.pdf">Big Bang
+Nucleosynthesis</A>
+<br>
+
+<p>
+<b><A HREF="ps5.pdf">Problem Set 5 (due Fri 10/20)</a></b> 
+(<A HREF="ps5sol.pdf">Solutions</A>)
+<br>Reading: (1) Reread Ch 2.4 of Dodelson; (2) 
+All of <A HREF="darkmatrpp.pdf">Dark Matter</A>
+<br>
+
+<p>
+<b>Week of 10/22</b> 
+Start on your project. See Guidelines below. 
+
+<p>
+<b><A HREF="ps6.pdf">Problem Set 6 (due Fri 11/3)</a></b> 
+(<A HREF="ps6sol.pdf">Solutions</A>)
+<br>Reading: (1) Graham's <A
+HREF="http://astron.berkeley.edu/~jrg/ay202/node8.html"> notes </A> on
+"Dynamics of Ideal Fluids" (2) Ch 7.1 of Dodelson
+<br>
+
+<p>
+<b><A HREF="ps7.pdf">Problem Set 7 (due Fri 11/17)</a></b> 
+(<A HREF="ps7sol.pdf">Solutions</A>)
+<br>Reading:  Ch 7 of Dodelson
+<br>
+
+<p>
+<b><A HREF="ps8.pdf">Problem Set 8 (due Fri 12/1)</a></b> 
+<br>Reading:  Ch 4 and Ch 8.1-8.3 of Dodelson
+<br>
+
+<p>
+<b><A HREF="ps9.pdf">Problem Set 9 (due Fri 12/8)</a></b> 
+<br>Reading:  Ch 6 and Ch 8 of Dodelson
+<br>
+
+<p>
+<br><b><blink><font color=red>Cosmo Party Day</font></blink></b>: 12/15 Friday 1-5pm in Campbell 544.
+<br>
+<br><b>Projects</b>
+
+<br>
+The purpose of this assignment is to give you a chance to investigate
+in some depth a current research topic in cosmology, using the
+knowledge we have discussed in class.  This exercise is important
+because, unlike the standard graduate courses (e.g. EM, quantum, stat
+mech, radiative transfer), cosmology is a rapidly progressing subject
+that is filled with new (and sometimes wrong) research results and
+opportunities.  Hopefully you will get a taste of the excitement in the field.
+You will also get to practice giving
+oral presentations, an integral part of most scientists' research
+activities.
+
+<br>
+<br><b>Presentations</b>: Each talk is 15 minutes (strictly enforced).
+The audience is your classmates, so pedagogy is important.  All of the
+topics below are broad and have consumed many professional
+astro/physicists' lives.  Use your 15 minutes as if you were a
+professor recruiting your classmates to work on your topic.  Focus on
+questions such as: Why is it important (or is it)?  How is it done?
+What have we learned?  What to expect next?  I will link your
+presentation files so interested students can check it out for more
+details later.
+
+For several topics, I have discussed the theoretical background at
+length in class.  Here you should spend only one slide reviewing it
+and then jump into the observations and phenomenology.  For other
+topics, you should aim for a balance in theory and results.  
+Within this framework, you have the freedom to design your talk.
+The linked references are only meant to get you started.
+You should explore beyond it, read a lot, learn a lot, and filter
+out the essence to present to class.  
+
+<DL>
+<DT><DD>
+
+<b>1. CMB</b>
+
+<p>
+<b>Anna Treaster</b>: CMB primary anisotropies and non-Gaussianity
+<DL><DT><DD> WMAP <A HREF="http://map.gsfc.nasa.gov">website</A> 
+</DL>
+
+<p>
+<b>Amber Bauermeister</b>: CMB Sunyaev-Zeldovich effects; galaxy clusters
+
+<DL><DT><DD> 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2002ARA%26A..40..
+643C&amp;db_key=AST&amp;high=4147d84cc528137">
+Review article (2002)</A> by Carlstrom et al.
+
+<DT><DD> 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/9808050">Review article (1999)</A> by
+Birkinshaw
+</DL>
+
+<p>
+<b>Eric Bellm</b>: CMB polarization
+
+<DL><DT><DD> 
+Resuls from the <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2005ApJ...624...10L&amp;db_key=AST&amp;data_type=HTML&amp;format=&amp;high=43a86c681525217">
+DASI</A> and <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2004Sci...306..836R&amp;db_key=AST&amp;data_type=HTML&amp;format=">
+CBI</A> experiments
+
+<DT><DD> <A
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2003NewAR..4
+7..953C&amp;db_key=AST&amp;high=404bc0c04814894"> Observation summary
+article</A> by Carlstrom: "Status of CMB Polarization Measurements
+from DASI and Other Experiments"
+
+<DT><DD> <A HREF="http://xxx.lanl.gov/abs/astro-ph/0305272">
+Review </A> by Zaldarriaga
+
+<DT><DD> 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1999NewAR..43..157K&amp;db_key=AST&amp;high=4147d84cc527760">
+Lecture notes </A> by Kosowsky
+</DL>
+
+<b>2. Gravitational Lensing, Baryonic Dark Matter</b>
+
+<p>
+<b>Alex Selem</b>: Big Bang Nucleosynthesis;
+deuterium, helium, lithium, Omega_baryon
+
+<DL><DT><DD> 
+<A HREF="bbn.pdf">Article</A> from Review of Particle Physics (2006)
+
+<DT><DD> Review by Steigman (2003)
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307244">astro-ph/0307244</A>
+
+<DT><DD> Older review by Schramm and Turner (1998) 
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998RvMP...70..
+303S&db_key=AST&high=3c56026baa06645">Reviews of Modern Physics, 70, 303</A>
+</DL>
+
+<p><b>Pablo Velasco</b>: Strong and weak gravitational lensing
+
+<DL><DT><DD>
+  <A HREF="http://xxx.lanl.gov/abs/astro-ph/9606001">Lecture notes</A>
+by Narayan and Bartelmann
+<DT><DD>
+   Current list of multiply-lensed systems:  <A HREF="http://cfa-www.harvard.edu/castles"
+>CASTLES</A>
+<DT><DD>
+   <A HREF="http://www.jb.man.ac.uk/research/gravlens/index.html"> 
+   CLASS lensing survey </A>
+</DL>
+
+<p>
+<b>Elizabeth Dyer</b>: Gravitational microlensing; searches for baryonic dark matter 
+<DL>
+<DT><DD>
+   MACHO team <A HREF="http://wwwmacho.mcmaster.ca">website</A>
+<DT><DD>
+   OGLE team <A HREF="http://bulge.princeton.edu/~ogle">website</A>
+</DL>
+
+
+<b>3. Cold/Hot Dark Matter</b>
+
+<p>
+<b>Peter Williams</b>: Cold Dark Matter
+
+<DL><DT><DD>
+Cryogenic Dark Matter Search (CDMS) 
+<A HREF="http://cdms.berkeley.edu">website</A> 
+
+<DT><DD>
+   Latest WIMP limits from EDELWEISS team 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0605496">astro-ph/0605496</A>,
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0412061">astro-ph/0412061</A>
+
+<DT><DD>
+   WIMP "detection" from DAMA team 
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0405282">astro-ph/0405282</A>,
+<A HREF="http://xxx.lanl.gov/abs/astro-ph/0307403">astro-ph/0307403</A>
+
+<DT><DD> Gamma-ray telescopes <A
+HREF="http://www.mpi-hd.mpg.de/hfm/HESS/HESS.html">H.E.S.S.</A>: dark
+matter annihilation signatures
+</DL>
+
+
+<p>
+<b>Willie Klemm</b>: Warm/Hot Dark Matter: neutrino oscillations, masses
+<br>
+<b>Adrian Down</b>: 
+the solar neutrino problem, supernova neutrinos
+
+<DL><DT><DD>
+  <A HREF="http://nobelprize.org/physics/laureates/2002/public.html"> 2002
+   Nobel Prize</A> to Davis and Koshiba
+
+<DT><DD>
+   John Bahcall's neutrino <A HREF="http://www.sns.ias.edu/~jnb">website</A>
+
+<DT><DD> Underground experiments: <A
+HREF="http://www-sk.icrr.u-tokyo.ac.jp/doc/sk/index.html">SuperKamiokande</A>, <A HREF="http://www.sno.phy.queensu.ca">Sudbury Neutrino Observatory</A> (SNO)
+
+<DT><DD> <A HREF="http://snews.bnl.gov">SNEWS</A>: The SuperNova Early Warning System
+
+</DL>
+
+<b>4. Galaxies, Dark Energy</b>
+<p>
+<b>Thea Steele </b>: Galaxy surveys, constraints on w from baryon
+oscillations, large-scale structure of the universe,
+
+<DL>
+<DT><DD> <A HREF="http://www.sdss.org"> Sloan Digital Sky Survey (SDSS) </A>
+<DT><DD> <A HREF="http://www.aao.gov.au/2df"> Two-Degree-Field (2dF) Survey </A>
+</DL>
+
+<p>
+<b>Mike Childress </b>: Gravity waves 
+
+<DL><DT><DD>
+<A HREF="http://www.nobel.se/physics/laureates/1993/presentation-speech.html">
+The Hulse-Taylor Pulsar</A>: first indication for gravitational radiation
+<DT><DD> 
+<A HREF="http://www.ligo.caltech.edu"> LIGO experiment </A>
+<DT><DD> 
+<A HREF="http://lisa.jpl.nasa.gov"> LISA mission </A>
+</DL>
+
+<p>
+<b>(Chris Trinh)</b>: Galaxy and supermassive black hole mergers; numerical simulations 
+
+<DL><DT><DD>
+Old <A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1992ARA%26A..30..705B&amp;db_key=AST&amp;data_type=HTML&amp;format=&amp;high=43a86c681506873">review</a> on interacting galaxies by Barnes and Hernquist
+
+<DT><DD> 
+<A
+HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1998ARA%26A..36..5
+99B&amp;db_key=AST&am p;high=3c56026baa12271">Review</a> on
+cosmological simulations by Bertschinger
+</DL>
+
+<p>
+<b>(Oyvind Kvanes)</b>: Hubble parameter H_0; distance determination
+
+<DL><DT><DD>
+<DT><DD>
+<A HREF="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=2001ApJ...553..
+.47F&db_key=AST&high=3c56026baa24366">Freedman et al. (2001)</A>:
+Final HST Key Project paper on H_0 
+
+<DT><DD>
+<A HREF="http://www.rssd.esa.int/hipparcos">
+Hipparcos Satellite</A> 
+</DL>
+
+</DL>
+
+
+<p>
+<br>
+<b><font color="#000099">Instructor</font></b>: <A HREF="../index.html">
+Chung-Pei Ma </a><br>
+<b>Office</b>: 641B Campbell Hall <br>
+<b>Phone</b>: (510)642-4850 <br>
+<b>Fax</b>: (510)642-3411 <br>
+<b>Email</b>: cpma(at)berkeley.edu <br>
+
+<br>
+
+<b><font color="#000099">Grader</font></b>:
+Brad Hagan <br>
+<b>Office</b>: 715 Campbell Hall <br>
+<b>Email</b>: bhagan@berkeley.edu<br>
+<br>
+
+<b><font color="#000099">Lectures:</font></b> F 2:10-5pm; Campbell 544
+<br>
+<br>
+<b><font color="#000099">Office Hours:</font></b> Dec 8 Thu 3-4pm; Campbell 641B
+
+<BR>
+<BR>
+
+<B><font color="#000099">Main Text:</font></B> 
+<DL>
+<DT><DD>Scott Dodelson "Modern Cosmology" (Academic Press 2003; QB981.D634)
+
+<br>
+
+<DT><DD><A HREF="http://home.fnal.gov/~dodelson/errata.html"> Errata
+to Dodelson's textbook </A>: Let me know if you catch any.
+
+</DL>
+
+<B><font color="#000099">Supplementary Texts:</font></B> 
+<DL>
+<DT><DD>M. S. Longair "Galaxy Formation" (Springer-Verlag 1998; QB981.L846)
+
+<DT><DD> J. A. Peacock "Cosmological Physics" (Cambridge
+       University Press 1999; QB981.P37)
+
+<DT><DD>A. R. Liddle and D. Lyth "Cosmological Inflation and Large Scale 
+Structure" (Cambridge University Press 2000; QB991.I54L53)
+</DL>
+
+<B><font color="#000099">Grading:</font></B> 
+<DL>
+<DT><DD> 2/3 Problem Sets 
+<DT><DD> 1/3 Report (on observational cosmology and parameter determination)
+</DL>
+
+<b><font color="#000099">
+<A HREF="sylla.pdf">Printable Syllabus (pdf)
+</a></font></b> <br>
+
+<P><B><font color="#000099">Course Content:</font></B>
+<P><DL>
+<DT><DD> 1. <B>The Smooth Universe: the Friedmann-Robertson-Walker Model</B>
+
+<DL>
+<DT><DD> 1.1. The Cosmological Principle; Hubble parameter H; scale factor a 
+<DT><DD> 1.2. Friedmann equation; equation of state; density parameter Omega
+<DT><DD> 1.3. Time evolution of H, Omega, a; open, flat, closed models
+<DT><DD> 1.4. The Robertson-Walker metric
+<DT><DD> 1.5. Kinematical relations: age, time-redshift, distance-redshift, 
+angular sizes
+
+<P></DL>
+
+<P><DT><DD> 2. <B>The Bright Side: Thermal History/Big Bang Nucleosynthesis</B>
+
+<DL>
+<DT><DD> 2.1. Tour of the particle zoo
+<DT><DD> 2.2. Thermodynamics of Fermi and Bose gases in an expanding universe
+<DT><DD> 2.3. The first 3 minutes in 5.5 frames
+<DT><DD> 2.4. Light element abundance: helium, deuterium, lithium, 
+baryon-to-photon ratio
+<DT><DD> 2.5. Thereafter: radiation-matter equality; recombination; 
+the cosmic microwave background
+<P></DL>
+
+<P><DT><DD> 3. <B>The Dark Side</B>
+<DL>
+<DT><DD> 3.1. Two dark matter problems: baryonic vs. non-baryonic
+<DT><DD> 3.2. Warm/Hot dark matter: neutrino background; mass limits;
+neutrino oscillations
+<DT><DD> 3.3. Cold dark matter: what is it? current experimental searches
+<DT><DD> 3.4. Dark energy
+</DL>
+
+<P><DT><DD> 4. <B>The Lumpy Universe: Structure Formation Theory</B>
+<DL>
+<DT><DD> 4.1. Jeans theory of gravitational instability: static vs expanding 
+ medium
+<DT><DD> 4.2. Time evolution of density and velocity fields; baryonic Jeans mass
+<DT><DD> 4.3. Full linear perturbation theory:
+ general relativistic and Boltzmann approach
+<DT><DD> 4.4. Photon-baryon coupling; fluctuations in the cosmic microwave background
+<DT><DD> 4.5. Statistics of perturbation fields: power spectrum, correlation functions, non-Gaussianity
+<DT><DD> 4.6. Nonlinear gravitational collapse: analytical approximations;
+   numerical simulations
+</DL>
+
+<P><DT><DD> 5. <B>Very Early Universe</B>
+<DL>
+<DT><DD> 5.1. Successes and problems of the standard Big Bang model
+<DT><DD> 5.2. Phase transitions: scalar fields; equations of motion
+<DT><DD> 5.3. Inflation: slow-roll; reheating; quantum fluctuations;
+the Harrison-Zeldovich spectrum </DL>
+
+<P><DT><DD> 6. <B>Selected Topic</B> (student projects)
+<DL>
+<DT><DD> see above
+</DL>
+
+</DL>
+
+</TABLE>
+<p><hr><address>November 2006</address>
+</BODY>
+</HTML>	

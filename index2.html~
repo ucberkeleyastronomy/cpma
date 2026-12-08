@@ -1,0 +1,128 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd" >
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head>
+<title>Chung-Pei Ma</title>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8;" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+<div id="central" >
+
+  <br />
+  <h1 style="padding-left: 20px; padding-top: 10px; color: white; " >
+  Chung-Pei Ma
+  </h1>
+  <br />
+</div>
+<ul id="navlist" >
+  <li><a id="n1" title="go home" href="index.html">home</a></li>
+  <li><a id="n2" title="research" href="research.html">research</a></li>
+  <li><a id="n3" title="research team" href="research_team.html">research team</a></li>
+  <li><a id="n4" title="publications" href="publ.html">publications</a></li>
+<!--  <li><a id="n4" title="python for science" href="python.html">python</a></li>-->
+
+  <li><a id="n5" title="links" href="links.html">links</a><br /></li>
+</ul>
+
+<div id="content" >
+<div id="central_mbk" >
+
+  <h2>About me</h2>
+  <p>
+  <img style="width: 123px; height: 175px; float: right;" alt="Me"
+  src="IMG_0698r.jpg" />
+
+  Professor of Astronomy,
+  <a href="http://astro.berkeley.edu/" style="font-weight:bold;" > University of California, Berkeley</a> 
+  <br />
+ </p>
+  <p style="width:650px; padding-bottom:10px;" >
+Ma's scientific work has been on theoretical problems in
+cosmology with ties to observations.  Four personae have been
+diagnosed for her multiple personality syndrome, although her graduate
+students (see below) may report (and have induced) more identities.
+
+
+  </p>
+
+  Much of my recent work has been related to running and analyzing the   <b><a href="http://www.mpa-garching.mpg.de/galform/millennium-II/"
+  target="_blank" >
+  Millennium-II Simulation
+  </a></b>
+  <br />
+  (see <a
+  href="http://www.mpa-garching.mpg.de/galform/millennium-II/index.html#Movies"
+  target="_blank" >movies</a> and 
+  <a href="http://www.mpa-garching.mpg.de/galform/millennium-II/index.html#Images"
+  target="_blank" >images</a> or access 
+  <a href="http://www.mpa-garching.mpg.de/galform/millennium-II/data.html"
+  target="_blank" >data</a> from the simulation).
+  <br />
+
+  <!--
+  <span style="font-size:120%; color:#000000; font-style:italic; font-weight:bold; text-decoration:none; font-variant:small-caps;" >
+  News
+  </span>:
+  <span style="font-size:100%;" >
+  Information about the
+  <b><a href="http://www.mpa-garching.mpg.de/galform/millennium-II/"
+  target="_blank" >
+  Millennium-II Simulation
+  </a></b>
+  (including
+  <a href="http://www.mpa-garching.mpg.de/galform/millennium-II/index.html#Movies" target="_blank" > movies</a>,
+  <a href="http://www.mpa-garching.mpg.de/galform/millennium-II/index.html#Images"
+  target="_blank" > images</a>, and
+  <a href="http://www.mpa-garching.mpg.de/galform/millennium-II/data.html"
+  target="_blank" >data</a>)
+  </span>
+  <br />
+-->
+  <br />
+  <br />
+  <h2>Contact Information</h2>
+  <p>
+  <span style="font-style: italic; font-weight: bold;" >
+  e-mail</span>: &nbsp;cpma[at]berkeley.edu<br />
+
+  <span style="font-style: italic; font-weight: bold;" >
+  phone</span>: &nbsp; UC no longer has budget for this <br />
+  <span style="font-style: italic; font-weight: bold;" > 
+  fax</span>: &nbsp;510-642-3411 <br />
+
+  <br />
+  <span style="font-style: italic; font-weight: bold;">Mailing address</span>:
+  <br />
+  Department of Astronomy<br />
+  601 Campbell Hall <br />
+  University of California, Berkeley <br />
+  Berkeley, CA 94720</p>
+</p>
+
+<br />
+<!--<p></p>-->
+<h2></h2>
+<p>
+<i>Last modified: January 2011</i>
+</p>
+</div >
+<div id="footer">
+</div>
+</div>
+</div>
+
+<!-- Start of StatCounter Code -->
+<script type="text/javascript">
+sc_project=215281; 
+sc_invisible=1; 
+sc_partition=0; 
+sc_security=""; 
+</script>
+
+<script type="text/javascript" src="http://www.statcounter.com/counter/counter_xhtml.js"></script><noscript><div class="statcounter"><a class="statcounter" href="http://www.statcounter.com/free_hit_counter.html"><img class="statcounter" src="http://c1.statcounter.com/215281/0//1/" alt="hidden hit counter" /></a></div></noscript>
+<!-- End of StatCounter Code -->
+
+</body>
+</html>

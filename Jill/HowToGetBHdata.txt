@@ -1,0 +1,23 @@
+To get the black hole data for the various runs, you need to examine a text
+file that my version of GADGET produces in addition to the normal output.
+
+nginfo.txt contains the position and velocity of the BH particles.
+ This file is a set of one line records in plain text. The relevant entries
+ in each line (and their position counting from 1 in the line)
+ 
+ current time (1)  - the time of the record
+ merged (2)        - if the two black holes have `merged' 1 is yes, 0 is no
+ Position of BH A (6-8) - x, y, z position of BH particle A, when there are
+      two BHs that have merged, the info in A contains the merged BH info
+ Velocity of BH A (9-11) - vx, vy, vz of BH A
+ Position of BH B (15-17) - x, y, z position of BH particle B
+ Velocity of BH B (18-20) - vx, vy, vx of BH B
+ 
+ 
+mdotinfo.txt contains the mass information.  The format is similar, but the
+ entries in each line are different.
+ 
+ current time (1) - the time of the record
+ mass of BH A (18) - the mass of BH particle A according to the model
+ mass of BH B (19) - the mass of BH particle B according to the model
+ 

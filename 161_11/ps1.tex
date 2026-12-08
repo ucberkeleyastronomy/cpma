@@ -1,0 +1,119 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+%\pagestyle{empty}
+
+\begin{document}
+\noindent{Phys/Astro C161: Relativistic Astrophysics and Cosmology}\hfill 
+January 26 2011
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 1}
+\bigskip
+\noindent\underline{\bf Due: 5pm Friday February 4} (in the Basement of Campbell Hall)
+
+\bigskip
+
+\noindent{\large \bf Homework Policy}: {\bf No late homework}.  You may discuss the problem set with your classmates but you must solve and write up the solutions
+and make the plots by yourself.
+All plots should be done on a computer.  
+
+%\medskip
+%\bigskip
+%\underline{\bf Reading:  Ch 4 and 5 of Ryden}
+
+\vspace{22pt}
+
+\noindent 0. {\bf Read Ch 4 and 5 of Ryden}
+
+\bigskip
+
+\noindent 1. {\bf Time Evolution of $\Omega$}
+
+\bigskip
+As we discussed in class, the density parameter $\Omega$ generally is
+not a constant in time.
+
+\medskip
+(a) From the Friedmann equation, derive
+%and the relation $\rho_i \propto a^{-3(1+w_i)}$ (for component $i$), 
+\begin{equation}
+%{{1-\Omega (a)}\over \Omega (a)} = {{1-\Omega_0}\over \Omega_0}\, a^{1+3w}\,,
+   {1-\Omega (a)} = {{1-\Omega_0}\over 1-\Omega_0 + \Omega_{0,\Lambda} a^2
+  +  \Omega_{0,m} a^{-1}   +  \Omega_{0,r} a^{-2} }
+\end{equation}
+where $\Omega_0=\Omega(a=1)=\Sigma_i \Omega_{0,i}$ is the present-day
+value of the {\it total} density parameter $\Omega(a)$.
+
+\medskip
+(b) What is the asymptotic value of $ \Omega(a)$ toward the Big Bang?
+Does it depend on $\Omega_0$?
+% or the individual $\Omega_{0,i}$? 
+
+\medskip
+(c) Compute $\Omega(a)$ at $a=10^{-3}$ for four values of
+$(\Omega_{0,m}, \Omega_{0,\Lambda})$: (0.27, 0.0), (0.27, 0.73), (1.0, 0.0),
+and (2.7, 0.0).  (The universe at $a=10^{-3}$ is matter-dominated to a
+good approximation, so you can ignore radiation.)  Plot $\Omega(a)$
+for the four cases.  (Use logarithmic scales for both axes and the
+range $10^{-3}$ to 1 for $a$.)
+
+\medskip
+(d) From the parametric solutions to the Friedmann equation, show that
+$a(t)\propto t^\beta$ at {\it small} $t$ for both open and close models.
+(Again, consider only matter-dominated era.)  Find the value of
+$\beta$ and compare it to the value for the flat model.  Is your
+answer consistent with (c)?
+
+\vspace{22pt}
+
+\noindent 2. {\bf Fate and Age of the Universe}
+
+\bigskip
+Depending on the average energy density, a universe can be open, flat,
+or closed.  Consider three universes with $\Omega_0=0.27$, 1.0, and 2.7,
+respectively.  Assume $H_0=72$ km s$^{-1}$ Mpc$^{-1}$ and a
+matter-dominated era (i.e. ignore radiation and the cosmological
+constant).
+
+\medskip
+(a) Express $H_0$ in units of inverse years. (Show your work.)
+
+\medskip
+(b) For the closed universe, calculate the time (in years)
+when the expansion reaches a maximum, and the time when
+the ``Big Crunch'' occurs.
+
+\medskip
+(c) For the flat universe, compute $\dot{a}$ in the limit as $t\rightarrow\infty$.
+
+\medskip
+(d) For the open universe, use the parametric expression given in lecture to compute $\dot{a}$ in the limit as $t\rightarrow\infty$.  Compare your answer to part (c).
+
+\medskip
+(e) Using the fact that $a(t_0)=1$, compute $t_0$ for all three models. 
+%(Hint: for the open and closed cases first solve for $\theta_0$.)
+
+\medskip
+(f) On a single plot, draw three curves for the scale factor $a$
+vs. proper time $t$ for the three universes.  Use linear scales for
+both axes.  
+
+\smallskip Line up the $a(t)$ curves so that $t_0=0$ for {\bf all three
+  models} (i.e. we are shifting the time axis for each model so that all
+three universes have $a=1$ at $t=0$ instead of $a=0$ at $t=0$).  Your time
+axis should go from -20 Gyr to +50 Gyr.
+
+\smallskip 
+Be sure to label the time when the Big Bang occurs on each curve
+(this will occur in the past at negative $t$), and the times when the
+closed universe reaches a maximum and undergoes the Big Crunch.
+
+\end{document}

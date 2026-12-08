@@ -1,0 +1,153 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+\pagestyle{empty}
+\def\om{\Omega_{0,m}}
+
+\begin{document}
+\noindent{Phys/Astro 161: Relativistic Astrophysics and Cosmology}\hfill 
+April 25 2011
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 8}
+\bigskip
+
+\noindent\underline{\bf Due noon Monday May 2}
+
+
+\vskip 20pt
+
+1. \underline{\bf The Horizon Problem}
+
+\bigskip
+
+The particle horizon at cosmic time $t$ is the {\it physical}
+distance that light has traveled since $t=0$; it defines the maximum
+distance for causal communication:
+\begin{equation} 
+  d_H(t) = a(t) \int_0^r {dr^\prime\over \sqrt{1-kr^{\prime\,2}}} = a(t)
+  \int_0^t {c\, dt^\prime\over a(t^\prime)} \,. 
+\label{dh}
+\end{equation} 
+
+The integral can be solved exactly in the matter-dominated era for
+$\Omega_\Lambda=0$:
+
+%\begin{equation}
+\[    d_H(z)= \left\{ \begin{array}{ll}
+          {c\over H_0 \sqrt{1-\om}} (1+z)^{-1}\,\cosh^{-1}
+        \left[ 1+ {2(1-\om)\over (1+z)\om} \right] \,, & \om < 1 \\
+         {2c\over H_0} (1+z)^{-3/2}\,, &  \om=1 \\
+         {c\over H_0 \sqrt{\om-1}} (1+z)^{-1}\,\cos^{-1}
+        \left[ 1- {2(\om-1)\over (1+z)\om} \right] \,, & \om > 1
+        \end{array} \right.  
+\]
+%\end{equation}
+%\end{eqnarray}
+   
+
+\bigskip
+(a) Verify that eq.~(\ref{dh}) indeed gives the expression above for 
+the $\om=1$ model.  (Extra credit: verify the other two models.)
+
+\bigskip
+(b) What is the present horizon size (in Mpc) if $\om=0.27$? $\om=1$? $\om=2.7$?
+
+\bigskip
+(c) Show that at high redshifts $1+z \gg \om^{-1}$, a good
+approximation for all three cases is given by
+\begin{equation}
+        d_H(z) \approx {2c\over \sqrt{\om} H_0}\, (1+z)^{-3/2}\,.
+\end{equation}
+(You may find the identity $\cosh^{-1} x=\ln(x+\sqrt{x^2-1})$ useful.)
+
+%(b) Show that the (comoving) horizon size at matter-radiation equality
+%can be written as $\lambda_{eq} = \alpha\,(\om\,h^2)^{-1}$, and
+%compute the value of $\alpha$ in Mpc.
+ 
+\bigskip
+(d) Show that the {\it comoving} size of the particle
+horizon at the time of photon decoupling can be written as
+$\lambda_{dec} = \beta\,(\om\,h^2)^{-1/2}$, and compute the value
+of $\beta$ in Mpc.
+        
+\bigskip (e) Estimate the angular size (in degrees) subtended by
+$\lambda_{dec}$ on the sky today.  
+(Strictly speaking, we should use the {\it acoustic} horizon of the
+baryon-photon fluid rather than $\lambda_{dec}$ here, but the two length
+scales are similar.)
+This is called the horizon problem.  Why is this a {\it problem}?
+
+\end{document}
+
+\vskip 28pt       
+
+%\noindent 3. \underline{\bf When did Recombination Occur?}
+\noindent 2. \underline{\bf When were CMB photons emitted?}
+ 
+\bigskip (a) A precise calculation of the time evolution of the electron
+ionization fraction requires integration of the rate equations for atomic
+transitions.  We can nonetheless estimate the redshift of electron-proton
+recombination fairly accurately using the equilibrium distributions derived
+in class when we discussed the thermal history of the universe.
+
+\medskip 
+
+Using the equilibrium distributions, write down an expression for the
+ratio, $n_p n_e/n_H$, where $n_p$, $n_e$, and $n_H$ are the physical
+number densities of protons, electrons and {\it neutral} H atoms that are in
+thermal equilibrium with photons at temperature $T$.  (Assume $k_B T
+\ll m_e c^2$, H atoms are in the ground states, and ignore He and
+heavier elements for simplicity.)
+ 
+\bigskip
+
+(b) Using part (a), write down an expression for $x_e^2/(1-x_e)$, where
+$x_e\equiv n_e/n_B$ is the fractional ionization, and $n_B=n_p+n_H$ is the
+baryon number density (again ignore He and heavier elements).  
+Your expression should depend only on $T$, fundamental constants, and
+cosmological parameters.
+
+\medskip 
+
+Make a plot of $x_e$ vs. redshift, and find the redshift and the
+corresponding temperature at which the universe was 10\% ionized,
+i.e. $x_e=0.1$.  Use $\Omega_{0,B} h^2=0.023$.
+
+
+
+
+
+2. \underline{\bf Structure Formation II: Cold and Hot Dark Matter}
+ 
+\bigskip
+Return to the matter-dominated era in a flat universe, but now
+consider a two-component matter model, e.g., cold dark matter (CDM) plus
+massive neutrinos.  The density parameters for the two components are
+$\Omega_c$ and $\Omega_\nu$, and $\Omega_c+\Omega_\nu=1$.  On scales
+smaller than the neutrino Jeans length, the neutrinos do not cluster
+appreciably gravitationally, so perturbations in the neutrinos density
+are negligible compared to those in the CDM.  For these scales, 
+
+\bigskip
+(a) Write down the evolution equation for the CDM density perturbation
+$\delta_c$, and find the solutions.
+
+\bigskip
+(b) How do your solutions compare with those found in class in the limit
+$\Omega_c \rightarrow 1$?  How does the growth of $\delta_c$ change
+as $\Omega_c$ increases?
+
+\bigskip
+(c) Are there any values of $\Omega_c$ for which there is no
+growing solution? 
+
+ 
+

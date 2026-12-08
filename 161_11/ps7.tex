@@ -1,0 +1,248 @@
+\documentstyle[11pt]{article}
+\tolerance=10000
+\baselineskip=20pt
+\textwidth=6.7truein
+\textheight=9.truein
+\hoffset=-.8truein
+\voffset=-1.truein
+\parindent=0em
+\pagestyle{empty}
+
+\begin{document}
+\noindent{Phys/Astro 161:  Relativistic Astrophysics and Cosmology}\hfill 
+March 30 2011
+
+\medskip
+\noindent C.--P. Ma
+\vskip 20pt
+\centerline{\Large \bf Problem Set 7}
+\bigskip
+\noindent\underline{\bf Due 5pm Friday April 8}
+
+
+
+%\vskip 20pt
+
+%\noindent 1. \underline{\bf Validity of Non-Interacting Electron Gas}
+%
+%\bigskip
+%No one in class has questioned why we can treat the electrons in the
+%early universe as a non-interacting thermal gas despite their Coulomb
+%interactions.  Give a heuristic argument (i.e. don't worry about
+%numerical factors of order 1) for why this is okay.  ({\it Hint}:
+%Compare the relevant energies.)
+
+\vskip 22pt
+
+0.  \underline{\bf Reading}: Ch.~12 of Ryden
+
+\vskip 22pt
+
+\noindent 1. \underline{\bf Sound Waves and Jeans Length}
+(based on Binney \& Tremaine 5.1)
+
+\bigskip
+
+At typical sea-level conditions, the density of air
+is $1.2\times 10^{-3}$ g cm$^{-3}$ and the speed of sound is
+$3.4\times 10^4$ cm sec$^{-1}$. 
+
+\bigskip
+
+(a) Estimate the Jeans length and comment on how it compares with the thickness
+of the atmosphere and if you expect Jeans instabilities to occur.
+
+\bigskip
+
+(b) Find the fractional change in frequency {\it due to the self-gravity}
+of the air, for a sound wave with wavelength 1 meter.  ({\it Hint:} Recall
+that when the self-gravity of a medium is negligible, the dispersion
+relation for sound waves is simply $w^2=v^2_s k^2$.)
+
+\vskip 22pt
+
+\noindent 2. \underline{\bf No More Jeans Swindle}
+(based on Binney \& Tremaine 5.2)
+
+\bigskip
+
+The Jeans instability can be analyzed exactly, without invoking the
+Jeans swindle, in certain cylindrical rotating systems.  Consider a
+homogeneous, self-gravitating fluid of density $\rho_0$, contained in
+an infinite cylinder of radius $R_0$.  The cylinder walls and the
+fluid rotate at uniform angular speed $\vec\Omega=\Omega \hat{z}$,
+where $\hat{z}$ lies along the axis of the cylinder.
+The Euler equation for this rotating system is
+\begin{equation}
+	{\partial \vec{v}\over \partial t} + (\vec{v}\cdot \vec{\nabla})\vec{v}
+	= - {1\over \rho} \vec{\nabla} P - \vec{\nabla} \phi 
+	- 2 \vec\Omega \times \vec{v} + \Omega^2 (x\hat{x}+y\hat{y})\,,
+\end{equation}
+where the additional terms are the Coriolis and centrifugal forces.
+
+\bigskip
+
+(a) From the Poisson equation, show that the gravitational force per unit
+mass inside the cylinder is
+\begin{equation}
+   -\vec{\nabla} \phi_0 = -2\pi G \rho_0 (x\hat{x}+y\hat{y}) \,.
+\end{equation}
+
+\bigskip
+
+(b) From the Euler equation above, write down an expression for the same quantity,
+$-\vec{\nabla} \phi_0$, assuming the fluid is in equilibrium with
+zero velocity and no pressure gradients.  What condition must 
+$\Omega$ obey to eliminate the Jeans swindle?
+
+\bigskip
+
+(c) Let $R_0 \rightarrow \infty$ so that the boundary condition due to the
+wall can be neglected.  From the perturbed fluid equations, find the
+dispersion relation for waves propagating {\bf parallel} to the rotation
+axis $\hat{z}$.  Discuss if these waves are stable.
+
+\bigskip
+
+(d) {\bf (Extra Credit -Big Bonus!)} Find the dispersion relation for waves
+propagating {\bf perpendicular} (you may pick $\hat{x}$ without loss of
+generality) to the rotation axis $\hat{z}$.  Discuss if these waves are
+stable.
+
+\vskip 22pt
+
+3. \underline{\bf Structure Formation I: Radiation Era}
+ 
+\bigskip
+In class we derived the time evolution of density perturbations in
+non-relativistic matter $\delta_m$ (above the Jeans length) in the
+matter-dominated era.  Here we will find the
+behavior of $\delta_m$ in the radiation-dominated era.  Assume
+a flat, $\Omega_\Lambda=0$ universe for simplicity.  
+
+\bigskip
+(a) Assume that the {\it perturbation} in radiation, $\delta_r$, is
+negligible.  Show that the {\it linearized} evolution equation for
+$\delta_m$ can be written as
+\begin{equation}
+   {d^2\delta_m \over d y^2} + {2+3y \over 2y (1+y)} {d\delta_m\over dy}
+        -{ 3 \over 2y (1+y)} \delta_m =0  \,,
+\end{equation}
+where $y \equiv \rho_m/\rho_r=a/a_{eq}$ and $a_{eq}$ is the equality
+time.
+
+\bigskip
+(b) At late time ($y\gg 1$), compare your solutions for $\delta_m$ 
+with those derived in class.
+
+\bigskip
+(c) Verify that $\delta_m \propto y + 2/3$ is a solution to eq.~(3) in
+general.  Can $\delta_m$ grow much in the radiation-dominated era?
+
+
+\vskip 20pt
+
+4. \underline{\bf Structure Formation II: $\Omega_m\neq 1$ Models}
+
+\bigskip
+In class we derived the growths of linear density perturbations 
+in matter for cosmological models with different $\Omega_m$ (assuming 
+$\Omega_\Lambda=0$).    
+
+\bigskip (a) Plot the growing solution $\delta_m(a)$ on a log-log scale for
+$a=0.001$ to 1 for four cosmological models: $\Omega_{0,m}= 0.03, 0.1, 0.3$ and 1.
+Normalize all your curves to $\delta_m(a=0.001)=0.001$.  {\bf Make sure to
+  plot all curves on a single figure so you can compare them.}
+
+\bigskip 
+(b) How does the growth of perturbations depend on $\Omega_{0,m}$?  If the four
+models you plotted all produce the same level of perturbations today (that
+matches the observed number density of galaxies, for example), how
+do you expect (qualitatively) the amount of structures to differ in the
+four models at redshift 3?
+
+\end{document}
+
+
+
+
+\vskip 22pt
+
+
+3. \underline{\bf $\pi$ is not a constant}
+
+\bigskip
+Recall that the Schwarzcshild metric
+
+\[
+ds^2=-\left(1-\frac{2GM}{rc^2}\right) c^2 dt^2 + \left(1-\frac{2GM}{rc^2}\right)^{-1} dr^2 + r^2 \left(d\theta^2 + \sin^2\theta d\phi^2\right)
+\]
+describes the spacetime surrounding a non-rotating spherically symmetric
+mass $M$.  Here $r$ is a \textbf{comoving} coordinate and not a real
+physical distance; the physical distance is given by integrals over
+$ds$.   In the following we will take slices of spacetime at constant time
+($dt=0$).
+
+\medskip
+(a) Compute the physical circumference, $C$, at a given coordinate
+distance $R$ from the center of a black hole of mass $M$ at fixed $\theta=\frac{\pi}{2}$.
+
+\medskip (b) Compute the physical distance $R_{phys}$ from the center of
+the black hole out to the coordinate distance $R$.  Assume $R>R_{s}$ and
+take the absolute value of $\left(1-\frac{2GM}{rc^2}\right)$.
+
+\medskip
+
+\hspace{0.2in} {\footnotesize{{[}Hint: The following facts may be helpful: 
+
+\[
+\int_{0}^{1}\sqrt{\frac{\xi}{1-\xi}}d\xi=\frac{\pi}{2},\,\,\,\int_{1}^{\alpha}\sqrt{\frac{\xi}{\xi-1}}d\xi=\ln\left(\sqrt{\alpha-1}+\sqrt{\alpha}\right)+\sqrt{\alpha-1}\sqrt{\alpha}
+\]
+
+\hspace{0.2in} where $\alpha>1$ is a constant.]}}
+
+\medskip 
+
+(c) Use your answers to part (a) and (b) to compute $\Pi$, where\[
+C\equiv2\Pi R_{phys}\]
+
+\medskip
+
+(d) Plot $\Pi$ as a function of $\xi\equiv R/r_{s}$ for
+$\xi\in\left[1,10^{3}\right]$ (use logarithmic scales for the x axis). What
+happens to $\Pi$ as $\xi\rightarrow\infty$?
+
+1. \underline{\bf Why Are Massive Neutrinos Considered Hot Dark Matter?}
+
+\bigskip
+(a) Show that the average momentum of cosmic background neutrinos at
+temperature $T_\nu$ is given by
+\begin{equation}
+        \left< p \right > \propto k\, T_\nu/ c\,,
+\end{equation}
+and compute the constant of proportionality.  (Assume $m_\nu < 1$ MeV
+so they were relativistic when they decoupled.)
+
+\bigskip
+(b) Using the non-relativistic expression $p=m_\nu\, v$, show that the
+average neutrino speed can be written as
+\begin{equation}
+        \left< v \right>\, =  \beta \left( {1\, {\rm eV}\over m_\nu} \right)
+        \left( {T_\nu\over 1.945} \right) \,,
+\end{equation} 
+and compute the constant $\beta$ in km/s.  
+
+%\bigskip
+For a neutrino mass around 1 eV, is the non-relativistic assumption
+appropriate at the present time?  What about at the equality redshift you derived
+in the previous problem set (you should have found $z_{eq}\approx 4000$)? 
+
+\vskip 22pt
+
+
+
+
+
+
+
+

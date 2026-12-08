@@ -1,0 +1,358 @@
+<HTML>
+<HEAD>
+<TITLE>Chung-Pei Ma's Homepage</TITLE>
+</HEAD>
+
+<BODY BGCOLOR=FFFFFC LINK=000066 VLINK=#3366cc>
+
+<TABLE CELLSPACING=0 CELLPADDING=0 BORDER=0>
+<TR>
+<TD WIDTH=640 COLSPAN=2><IMG SRC=title_top.gif></TD>
+</TR>
+<TD><IMG SRC=title_bot.gif></TD>
+<TD><FONT FACE="Arial,Sans-Serif" COLOR=000066 SIZE=+2>
+<A HREF=/faculty_pgs/></></FONT></TD>
+</TR>
+
+</TD>
+
+<TD WIDTH=820 VALIGN=top>
+<FONT FACE="Arial,Sans-Serif" >
+
+<table border="0" align=center>
+<tr>
+<td> <IMG SRC="cpma.jpg" ALIGN=left>  </td>
+
+<td>    </td>
+<font size=-2> Wendy Edelstein photo
+
+<td>
+<br> <b> <font size=+1>  Chung-Pei Ma <BR>Professor of Astronomy</FONT></B>
+<BR><BR>         Ph.D. (Physics) 1993 Massachusetts Institute of Technology            
+</td>
+</tr>
+</table>
+
+<table align=center width=85%>
+
+<tr>
+<td valign=top>
+<br>
+<P><i>Office</i>: 641B Campbell Hall <br>
+<i>Phone</i>: (510) 642-4850<br>
+<i>Fax</i>: (510) 642-3411<br>
+<i>Email</i>: cpma AT astro.berkeley.edu <br>
+
+</td>
+
+<td valign=top>
+
+<i>Mailing Address</i>: <br>
+<p>
+601 Campbell Hall <br>
+Department of Astronomy <br>
+UC Berkeley <br>
+Berkeley, CA 94720
+
+</td>
+</table>
+
+<br>
+<br>
+
+<hr>
+<pre>
+<center>
+<h3><a href="#research">Research Interests</a>   <a href="#recent">Recent Research Results</a>   <a href="#group">Research Group</a>  
+ 
+<a href="#article">Articles</a>   <a href="#teach">Teaching</a>   
+
+<a href="http://astro.berkeley.edu/~cpma/publ.html">Publications</a>   <a href="http://astro.berkeley.edu/~cpma/shadypast.html">More information</a>
+</center>
+</pre>
+
+
+<h2>
+<table align=center width=85%>
+
+<tr>
+<td valign=top>
+
+<a name="research" <hr><br><b> Research Interests: </b> </a> 
+<br>
+
+<P>
+
+My scientific work has been on theoretical problems in
+cosmology with ties to observations.  Four personae have been
+diagnosed for my multiple personality syndrome, although my graduate
+students (see below) may report (and have induced) more identities:
+
+<OL>
+<LI> <b>The Smooth Side: </b> During the first ten million years or so
+after the big bang, the fluctuations in matter and radiation in the
+universe remain small enough that they can be viewed as tiny ripples
+imprinted on a smooth background.  The universe at this stage is well
+described by the linear cosmological perturbation theory, which I have
+investigated in some depth.  This theory is specified by the coupled
+Einstein, Boltzmann, and fluid equations and is the foundation for
+many calculations in cosmology, e.g., the matter fluctuation power
+spectra and the temperature variations imprinted on the cosmic
+microwave background.
+
+<br>
+<br>
+
+<LI> <b> The Lumpy Side: </b> A major challenge in theoretical cosmology today
+is in understanding how small initial fluctuations in matter and
+radiation in the smooth universe grow under gravitational instability
+into highly collapsed objects in the lumpy universe.  I have been
+involved in designing and running large numerical N-body and
+hydrodynamical codes to simulate and study the nonlinear growth of
+dark matter and baryons.  
+
+<p>
+Lately my interests are in developing new analytical techniques to
+better understand and model the nonlinear structure in the universe.
+The questions I am tackling include the phase-space evolution of
+galaxy host halos and the origin of their density profiles.  This has
+led me into the deep trenches of the 90-year-old Fokker-Planck and
+dissipation-fluctuation theories.
+
+<br>
+<br>
+
+<LI> <b> The Dark Side: </b> The nature of dark matter remains one of
+the most intriguing unsolved mysteries in astronomy.  My interest has
+evolved from cold, to hot, to warm, and back to cold (but never
+lukewarm) dark matter, and has recently extended to the "dark energy."
+Our investigations involve making detailed theoretical predictions for
+the impact of dark matter and energy on structure formation.  By
+comparing these with observational results from, e.g., the high
+redshift universe and gravitational lenses, we can obtain constraints
+on the nature and abundance of dark matter and energy.
+
+<br>
+<br>
+
+<LI> <b> The Bright Side: </b> I occasionally manage to climb out of the dark
+and lumpy worlds.  During these sunny moments, I have collaborated with
+observers on a number of projects using telescopes at Palomar and
+Keck.  These have included dynamical studies of superclusters, surveys of
+intermediate redshift galaxies, and gravitational lensing studies of
+quasars and galaxy clusters.
+
+</ol>
+
+</table>
+
+<table align=center width=85%>
+
+<tr>
+<td valign=top>
+
+<a name="recent"><hr><br><b> Recent Research Results: </b></a>
+<br>
+
+<P> <A HREF="PRL21301.pdf">
+<em>Are Collisionless Cold Dark Matter Halos Collisionless?</em></A>
+by C.-P. Ma and M. Boylan-Kolchin (2004), 
+<A HREF="http://scitation.aip.org/dbt/dbt.jsp?KEY=PRLTAO&Volume=93&Issue=2">
+Physical Review Letters </A>, <b> 93 </b>, 021301. 
+
+<P><A HREF="59415.web.pdf"> <em>A Cosmological Kinetic Theory
+for the Evolution of Cold Dark Matter Halos with Substructure:
+Quasi-Linear Theory</em></A> by C.-P. Ma and E. Bertschinger (2004),
+<A HREF="http://www.journals.uchicago.edu/ApJ/journal/contents/ApJ/v612n1.html">
+Astrophysical Journal </A>, <b> 612 </b>, 28. 
+
+<P>
+Below are a movie and five snapshots (from our simulation) and two
+images (from earlier work by B. Moore and Jing & Suto), showing how
+small lumpy dark matter halos coexist and interact with big parent
+halos.  Ed Bertschinger and I have derived a kinetic theory based on
+cosmological perturbations of current standard model to describe this
+intriguing and interesting process.  The equation we found at the end
+of our calculation has a similar form as the equation for the Brownian
+motion of pollen particles suspended in a fluid first written down 90
+years ago by Fokker and Planck.  A similar equation is also used by
+some economists to calculate the asset price fluctuations in the
+market.  Cosmic structures, molecules, and money have something in
+common after all.
+
+
+<P><A
+HREF="http://www.phys.virginia.edu/classes/109N/more_stuff/Applets/brownian/brownian.html">
+<em> Watch </em> the Brownian motion! </a> (Warning: This product may
+cause drowziness.)
+<P>
+
+
+<P> <A HREF="movie.mpg" >Our Dark Matter Halo Formation Movie (mpeg
+format </a>; should be OK for Mac) <A HREF="movie.avi" > (avi format)
+</a> (After clicking here, the screen may appear completely white
+after loading.  Simply click on any part of white screen to start the
+movie.)
+
+<P> <A HREF="movie_big.avi" > A Higher-Resolution Version of the Movie (avi)
+</a>
+
+<P> Movie Snapshot <A HREF="snapshot1.gif" > 1  </a>, 
+<A HREF="snapshot2.gif" > 2  </a>, <A HREF="snapshot3.gif" > 3  </a>, 
+<A HREF="snapshot4.gif" > 4  </a>, <A HREF="snapshot5.gif" > 5  </a>
+
+
+<P><COLOR=red> <A HREF="localgroup.gif"> Candidate "Local Group" </a>
+from simulations by B. Moore et al. (2001), Physical Review D64,
+063508
+
+<P><COLOR=red> <A HREF="jingsuto.gif">
+12 Simulated Halos </a> from Jing and Suto (2000), Astrophysical Journal, 529, L69
+
+
+<P><COLOR=red> 
+Is dark matter profile really "universal"? 
+Here is its <A HREF="http://astro.berkeley.edu/~cpma/profile.html">
+checkered history  </A>
+
+</table>
+
+
+<table align=center width=85%>
+<tr>
+<td valign=top>
+<a name="group"><hr><br><b>The Team:  
+<br><br> You must obey 
+<A HREF="http://www.cs.unc.edu/~vogel/CompSciHumor/newtonsLaws.html">
+these three laws</a> to join The Team. 
+</td>
+</table>
+
+<table align=center width=85%>
+<tr>
+<td valign=top>
+<p>
+<br>
+<b> Graduate students 
+<br> to keep off the street: 
+<br><br><br></b>
+
+<P><color=red> <A HREF="http://astro.berkeley.edu/~mrbk">
+Michael Boylan-Kolchin</a> <br> (physics, 4th yr)
+
+<br> <p> <A HREF="http://astro.berkeley.edu/~julie">
+Julie Comerford</a> <br> (astro, 3rd yr)
+
+<br> <p> <A HREF="http://astro.berkeley.edu/~bhagan"> Brad Hagan</a> <br> 
+(physics, 2nd yr)
+
+<br> <p> <A HREF="http://astro.berkeley.edu/~shwetabh">
+Shwetabh Singh </a> <br> (astro, PhD 2004; postdoc <br>at Carnegie-Mellon)
+
+</td>
+
+<td valign=top>
+
+<br>
+<b>Other diligent students 
+<br>who brighten my days 
+<br>or eat cookies
+<br>at group meetings: 
+</b>
+<br><br>
+<center>
+<A HREF="http://astro.berkeley.edu/~acoil">
+Alison Coil</a><br>(PhD 2004; <br>Hubble Fellow <br>U. Arizona)
+
+<br> <p> <A HREF="http://socrates.berkeley.edu/~jpf">
+Jeff Filippini</a>
+ 
+<br> <p> <A HREF="http://astro.berkeley.edu/~elevine">
+Evan Levine</a>  
+</center>
+</td>
+
+<td valign=top>
+<br>
+<b>Postdocs to wine and dine: </b>
+<br><br><br><br>
+<p>
+
+Tzu-Ching Chang 
+<br> TAC Fellow
+<br> (Columbia PhD 2003)  
+
+<br><p>
+Alice Shapley 
+<br> Miller Fellow 
+<br> (Caltech PhD 2003
+<br>  Princeton Ass. Prof. 2005-) 
+
+</td>
+</TABLE>
+
+
+<table align=center width=85%>
+<tr>
+<td valign=top>
+<a name="teach"><hr><br><b> Teaching: </b></a>
+<br>
+<p>
+
+<P><A HREF="http://astro.berkeley.edu/~cpma/292">
+Astro 292 </a> : Current Research in Cosmology and
+Extragalactic Astronomy (Spring 2005)
+
+<P><A HREF="http://astro.berkeley.edu/~cpma/Ay228">
+Phys/Astro 228 </a> : Extragalactic Astronomy and Cosmology (Fall 2004)
+
+<p><A HREF="http://astro.berkeley.edu/~cpma/250">
+Astro 250 </a> : Advanced Topics in Modern Cosmology (Spring 2004)
+
+</TABLE>
+
+
+
+<table align=center width=85%>
+<tr>
+<td valign=top>
+<a name="article"><hr><br><b> Articles: </b></a>
+<br>
+
+<P> <A
+HREF="http://www.nature.com/nsu/030407/030407-1.html"> <em> Nature
+</em>: science update </a> "Dark matter doesn't move in mysterious
+ways"
+
+<P>
+
+<P> <A
+HREF="http://economist.com/science/displayStory.cfm?story_id=1698659"> 
+<em> The Economist </em> </a>:
+"Seeing in the dark"  
+<P>
+
+<P><A
+HREF="http://www.space.com/scienceastronomy/dark_matter_animated_030415-1.html">
+<em> SPACE.com </em> </a>: "Dark matter exposed" <P>
+
+<P><A
+HREF="http://www.astronomy.com/Content/Dynamic/Articles/000/000/001/566wqhyd.asp">
+<em> Astronomy Magazine </em> </a>: "Scientists simplify dark-matter
+theory"
+<P>
+
+<P><A HREF="http://www.berkeley.edu/news/berkeleyan/2003/11/20_dark.shtml">
+<em> Berkeleyan </em> </a>: "Dark matter forms a ghost universe" <P>
+
+<P> <A HREF="http://www.berkeley.edu/news/berkeleyan/2003/11/20_ma.shtml">
+<em> Berkeleyan </em> </a>: Me having a life?  
+
+<P> <A HREF="http://www.berkeley.edu/news/media/releases/2004/06/28_hobbies.shtml">
+<em> UCB NewsCenter </em> </a>: Me having a secret life? 
+</table>
+
+</TABLE>
+<p><hr><address>August 2005</address>
+</BODY>
+</HTML>	

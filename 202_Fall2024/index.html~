@@ -1,0 +1,281 @@
+<HTML>
+<HEAD>
+<TITLE>CP Ma's Astro 202</TITLE>
+</HEAD>
+
+<BODY BGCOLOR=FFFFFF LINK=000099 VLINK=#3366cc>
+
+<TABLE CELLSPACING=0 CELLPADDING=0 BORDER=0>
+<TR>
+</TR>
+
+
+<TD WIDTH=1800 VALIGN=top>
+<FONT FACE="Arial,Sans-Serif" >
+
+<center>
+<br> <b> <font size=+2>  Astronomy/Physics 202
+<br>  Astrophysical Fluid Dynamics
+<br>   (Fall 2024) </font></b>
+
+</center>
+
+<br><br><b><A HREF="ps9_2024f.pdf">Problem Set 9</a> <font color=red>(due 6pm Thursday December 12)</font></b>
+    <br>Reading: 
+    <a href="mhd_balbus.pdf">Ch 2, 4, 8</a> of Balbus MHD; MRI <a href="mri_review.pdf">review paper</a>
+
+<p>
+  Excellent intro article on turbulence: <a href="Ecke_turbulence_2005.pdf">The Turbulence Problem</a> by Robert Ecke (2005).
+  
+<br><a href="https://www.youtube.com/watch?v=fcjaxC-e8oY">Turbulence</a>: golf ball 
+dimples.  What <a href="https://www.youtube.com/watch?v=zZsvpw-JOO0">happens</a> when only half of the ball has dimples?
+
+<br><a href="https://www.youtube.com/watch?v=16aGSx9gFO4">Flying</a> snake and lizard.
+<a href="https://www.youtube.com/watch?v=fVa397fMEv4">TEDx talk</a>.
+
+<br><a href="https://www.youtube.com/watch?v=8V6kc0PQa14">Laminar flow</a>
+
+
+<p>  
+Images of <A HREF="billowcloud.jpg">billow clouds</a>, <A HREF="billowcloud_zinkova.jpg">above SF</a>, <A HREF="IMG_3991.jpg">Chung-Pei's shot</a>, <A HREF="starry_night.png">Starry Night</a>
+
+<br><A HREF="http://www.mpa-garching.mpg.de/~volker/arepo">AREPO code</a>: <A HREF="https://academic.oup.com/mnras/article/401/2/791/1147356">paper</a>
+
+<br>K-H instability <A HREF="http://www.mpa-garching.mpg.de/~volker/arepo/arepo_KH_instability_50x50.mp4">
+single mode</a>,
+<A HREF="http://www.mpa-garching.mpg.de/~volker/arepo/arepo_KH_1024x768.mp4">random noise</a> initial seeds
+<br>R-T instability: injecting dye in water <A Href="https://www.youtube.com/watch?v=yabqo7VFTYs">movie</a>
+
+<br>R-T instability <A HREF="http://www.mpa-garching.mpg.de/~volker/arepo/arepo_RT_1024x768.mp4">single mode</a>
+
+<br><A HREF="http://apod.nasa.gov/apod/image/1112/m1_hst_2400.jpg">Crab Nebula</a>
+
+
+
+<br><br><p>
+    <font color=red><b><blink>Presentation Schedule</blink></b></font>
+<p>
+
+  <DL>October 28 Monday
+    <DT><DD> <b>Olivia Aspegren</b>: Fluid dynamics of tennis. Talk <a href="https://docs.google.com/presentation/d/1MUKHQSLRVV7rww852G1bJAtOzWlAeF40RK-CZcRvyOo/edit#slide=id.p">slides</a>.
+    <DT><DD> <b>Ethan Levin</b>: Diffusion flames. Talk <a href="https://docs.google.com/presentation/d/1092cI8anCPi1K175iDHSRU7ENaN3Si2D5Kn0OJ9wF8s/edit#slide=id.p">slides</a>.
+  </DL>
+  
+  <DL>October 30  Wednesday
+    <DT><DD> <b>Savannah Cary</b>: Supernova ejecta. Talk <a href="https://docs.google.com/presentation/d/1rTEx4ElT6aWsi926NlrEvDMd9l1Y13df/edit#slide=id.p1">slides</a>.
+  </DL>
+
+<DL>November 4  Monday
+    <DT><DD> <b>Fatima Yousuf</b>: Earth climate modeling. Talk <a href="https://docs.google.com/presentation/d/1Mx-GAKwWDYckrr2PjYVhRucXK-gWXplFBDJl74qxGqc/edit#slide=id.p">slides</a>.
+    <DT><DD> <b>Peter Ma</b>: Physics-inform neural networks for fluid dynamics. Talk <a href="https://docs.google.com/presentation/d/1SCTfeRyciPIX5g4iy2pg0XM8tLukZGfGq0DLEAtVbk0/edit#slide=id.g263b5f66bea_0_16">slides</a>.
+  </DL>
+
+<DL>November 6  Wednesday
+  <DT><DD> <b>Katie Sharpe</b>: Superfluidity. Talk <a href="https://docs.google.com/presentation/d/16IQrONpHuhHHsMWsM51pQuav83-FIWP0pJbFZ-b3dnM/edit#slide=id.p">slides</a>.
+  <DT><DD> <b>Cooper Jacobus</b>: Simulating the cosmic web. Talk <a href="https://docs.google.com/presentation/d/129ULP9r4P8Ir67USfvGl-dvmMf2UieU_/edit#slide=id.g311d20f1595_0_0">slides</a>.
+</DL>
+
+<DL>November 13  Wednesday
+      <DT><DD> <b>Dylan Motley</b>: Shock wave/boundary layer interactions in hypersonic vehicles. Talk <a HREF="https://docs.google.com/presentation/d/1PXzh-hevtqJR4d3gXkekoefFPvco7s7K/edit#slide=id.p1">slides</a>.
+</DL>
+      
+<DL>November 18  Monday
+   <DT><DD> <b>Hao-Tse Huang</b>: Stellar oscillations and chaotic tides. Talk slides.
+   <DT><DD> <b>Keaton Ferguson</b>: Saturn's hexagonal storm. Talk <a HREF="https://docs.google.com/presentation/d/1ewAxFD1JbfyKtui2ZNJi77Ce_9N58bLBsON-Ypdf0Kg/edit#slide=id.g312acfffea0_0_29">slides</a>.
+  </DL>
+<DL>November 20  Wednesday
+    <DT><DD> <b>Evan Kaplan</b>: Helium flash and combustion in stellar envelopes. Talk <a HREF="https://docs.google.com/presentation/d/1TmI2cRwEHgvVPlnQBDNKp6QThJSCW1clM6NDyoKWxQE/edit#slide=id.p1">slides</a>.
+    <DT><DD> <b>Saahit Mogan</b>: Fluid dynamics of traffic flows. Talk <a HREF="https://docs.google.com/presentation/d/1Iqs9DdxkgEi5yBgEssyq6Cq514bOLotaXVClDu_mKGg/edit#slide=id.p">slides</a>.
+    </DL>
+<DL>November 25  Monday
+    <DT><DD> <b>Stephon Qian</b>: Stellar rotations and the Tayler-Spruit instability. Talk slides.
+    <DT><DD> <b>Tamar Ervin</b>: Astrophysical turbulences. Talk <a HREF="https://docs.google.com/presentation/d/1jzvKZuhLbvcp-WjICPuTl5V2MhDa2uIP/edit#slide=id.p1">slides</a>.
+  </DL>
+
+<p>
+    <font color=red><b><blink>Presentation Guidelines</blink></b></font>
+<p>
+  Email me your preferred topic by 5pm Wednesday October 2.
+  See samples below.  You are encouraged to select and define
+  your own topic.
+
+  <br><br> <b>Format</b>: Each talk is 15 minutes. The audience is your
+  classmates, and pedagogy is important.
+  <br>Each topic is likely broad and
+  has consumed many professional astro/physicists' lives.  Focus on
+  big questions such as:
+  <br>
+  <br>Why is it important?
+  <br>How is it done?
+  <br>What have we learned?
+  <br>What are the current limitations in understanding this problem/phenomenon?
+  <br>What to expect next?
+
+  <br><br> Be sure to draw connection to the equations
+  and theories derived in class, but don't spend time on derivations.
+  <br>Instead, emphasize applications, phenomenology, and how theories/models can and can't explain and predict observations.
+
+  <br><br><b>Sample topics</b>: Earth climate, ocean, tsunami,
+  tornadoes, planet atmospheres, solar wind, helioseismology,
+  astrophysical accretion disks, examples of fluid instabilities,
+  physics of baseball, numerical simulations of galaxy formation and
+  many more.
+
+<p>
+
+<br><br><A HREF="ps8_2024f.pdf">Problem Set 8</a> (due 6pm Friday November 22)
+
+<br><br><A HREF="ps7_2024f.pdf">Problem Set 7</a> (due 6pm Friday November 8)
+<br>Reading:
+<a href="http://www.pmaweb.caltech.edu/Courses/ph136/yr2012/1213.2.K.pdf">Ch 13.7</a> of Thorne and Blandford; <a href="hydro_balbus.pdf">Ch 7</a> of Balbus "Hydrodynamics"
+
+<br><br><A HREF="ps6_2024f.pdf">Problem Set 6</a> (due 6pm Friday October 25)
+
+<br><br>Problem Set 5 (due 6pm Friday October 18): An outline (1-2 pages) of your present
+aion.  Sketch the scope of the talk. <br>Provide references (i.e. review/journal papers; web links
+) that you are using to learn the topic.  The more detail you provide, the more feedback we can give you.
+
+<br><br><A HREF="ps4_2024f.pdf">Problem Set 4</a> (due 6pm Friday October 11)
+<br>Reading: <a href="chapter17.pdf">Ch 17</a> of Thorne and Blandford
+
+<br><br><A HREF="ps3_2024f.pdf">Problem Set 3</a> (due 6pm Friday October 4)
+<br>Reading: <a href="chapter16.pdf">Ch 16</a> of Thorne and Blandford
+  
+<br><br><A HREF="ps2_2024f.pdf">Problem Set 2</a> (due 6pm Friday September 27)
+
+<br><br><A HREF="ps1_2024f.pdf">Problem Set 1</a> (due 6pm Friday September 20)
+<br>Reading:
+<a href="http://www.pmaweb.caltech.edu/Courses/ph136/yr2012/1213.2.K.pdf">Ch 13.1-13.6</a> of Thorne and Blandford
+
+<!-- 
+Excellent intro article on turbulence: <a href="Ecke_turbulence_2005.pdf">The Turbulence Problem</a> by Robert Ecke (2005).
+
+<br><a href="https://www.youtube.com/watch?v=fcjaxC-e8oY">Turbulence</a>: golf ball dimples.
+  What <a href="https://www.youtube.com/watch?v=zZsvpw-JOO0">happens</a> when
+only half of the ball has dimples?
+
+<br><a href="https://www.youtube.com/watch?v=16aGSx9gFO4">Flying</a> snake and lizard.
+<a href="https://www.youtube.com/watch?v=fVa397fMEv4">TEDx talk</a>.
+
+<br><a href="https://www.youtube.com/watch?v=8V6kc0PQa14">Laminar flow</a>
+
+
+    
+-->
+
+  
+<br><br><p>
+<b><font color="#000099">Instructor</font></b>: <A HREF="../index.html">
+Chung-Pei Ma </a><br>
+<b>Office</b>: Campbell Hall 319 <br>
+<b>Email</b>: cpma(at)berkeley.edu <br>
+<b>Office hours</b>: 11:30-noon MW (right after class in 501B)<br>
+
+<br>
+<b><font color="#000099">Reader</font></b>:
+Jacob Pilawa </a><br>
+<b>Email</b>: jacobpilawa(at)berkeley.edu <br>
+<b>Help sessions</b>: 5pm Wednesdays (zoom <a href="https://berkeley.zoom.us/j/6565664084">link</a>)<br>
+
+
+<br><B><font color="#000099">Lectures:</font></b> MW 10:10-11:30am in Campbell 501B <br>
+
+<br><B><font color="#000099">Grading:</font></b> 70% problem sets; 30% in-class presentation
+<br>
+
+<br>
+<B><font color="#000099">Main References:</font></B> 
+<DL>
+<DT><DD> Thorne and Blandford: Modern Classical Physics (Princeton University Press 2017). A pre-published version (January 2013) is available <a href="http://www.pmaweb.caltech.edu/Courses/ph136/yr2012/1200.1.K-withContents.pdf">here</a>. <a href="http://www.pmaweb.caltech.edu/Courses/ph136/yr2012/1213.2.K.pdf">Ch 13</a>: Foundations of Fluid Dynamics
+<DT><DD> Balbus text: <a HREF="../202/hydro_balbus.pdf">Hydrodynamics</a>, <a HREF="../202/mhd_balbus.pdf">Magnetohydrodynamics</a>
+</DL>
+
+<B><font color="#000099">Supplementary References:</font></B> 
+<DL>
+<DT><DD> Clarke and Carswell: Principles of Astrophysical Fluid Dynamics (Cambridge University Press 2007)
+<DT><DD> Pringle and King: Astrophysical Flows (Cambridge 2007)
+<DT><DD> Shu: Gas Dynamics (University Science Books 1992)
+<DT><DD> Tritton: Physical Fluid Dynamics (Oxford Press 1988)
+<DT><DD> Acheson: Elementary Fluid Dynamics (Oxford Press 1990)
+<DT><DD> Landau and Lifshitz: Fluid Mechanics (1987)
+<DT><DD> Binney and Tremaine: Galactic Dynamics (Princeton Press 2008)
+</DL>
+
+
+<P><B><font color="#000099">Course Content:</font></B>
+<P><DL>
+<DT><DD> 1. <B>Basic Stuff about Fluids</B>
+<DL>
+<DT><DD> 1.1 Fluid approximation; fluid element
+<DT><DD> 1.2 Derivatives; Eulerian vs Lagrangian
+<DT><DD> 1.3 Mass conservation: continuity equation
+<DT><DD> 1.4 Momentum conservation: Euler equation; pressure; stress tensor 
+<DT><DD> 1.5 Energy conservation; equation of state 
+<DT><DD> 1.6 Examples of simple solutions: hydrostatic equilibrium; polytropic star; Lane-Emden equation  
+<DT><DD> 1.7 Bernoulli's principle
+</DL>
+
+<P><DT><DD> 2. <B>Waves and Flows</B>
+<DL>
+<DT><DD> 2.1 Sound waves
+<DT><DD> 2.2 Gravity waves, surface water waves, capillary waves
+<DT><DD> 2.3 Shock waves: jump conditions
+<DT><DD> 2.4 Blast waves; Sedov-Taylor similarity solutions; supernova remnants
+<DT><DD> 2.5 Supersonic flows: de Laval nozzle, Bondi accretion
+
+</DL> 
+
+<P><DT><DD> 3. <B>Fluid Instabilities</B>
+<DL>
+<DT><DD> 3.1 Gravitational instability: Jeans length, static vs expanding medium
+<DT><DD> 3.2 Gravitational instability in rotating disks: uniform vs differential rotation, epicycle frequency
+<DT><DD> 3.3 Rayleigh-Taylor instability
+<DT><DD> 3.4 Kelvin-Helmholtz instability
+<DT><DD> 3.5 Thermal instability: conduction, multi-phase medium
+
+</DL> 
+
+<P><DT><DD> 4. <B>Sticky stuff</B>
+<br>
+<DL>
+<DT><DD> 4.1 Viscous stress tensor and force: heuristic and mathematical derivations
+<DT><DD> 4.2 Navier-Stokes equation; Reynolds number
+<DT><DD> 4.3 Applications: Poiseuille flow, Stokes flow
+<DT><DD> 4.4 Accretion disk: molecular vs turbulent viscosity 
+
+<P></DL>
+
+<DT><DD> 5. <B>Kinetic Theory</B>
+<DL>
+<DT><DD> 5.1 Phase space; distribution function; Boltzmann equation
+<DT><DD> 5.2 Comparison to fluids: infinite hierarchy, closure relations
+<DT><DD> 5.3 Collisionless vs collisional matter: physics of the cosmic microwave background
+<DT><DD> 5.4 Stochastic processes; diffusion; Fokker-Planck equation
+</DL>
+
+<P><DT><DD> 6. <B>MagnetoHydroDynamics</B>
+<DL>
+<DT><DD> 6.1 Motivation; Maxwell's equations
+<DT><DD> 6.2 Ohm's law; induction equation; magnetic Reynolds number
+<DT><DD> 6.3 Ideal MHD; magnetohydrodynamic waves; Alfven speed
+<DT><DD> 6.4 Magnetorotational instabilities
+</DL>
+
+<P><DT><DD> 7. <B>Turbulence</B>
+<DL>
+<DT><DD> 7.1 Laminar vs turbulent flows
+<DT><DD> 7.2 Energy cascade; Kolmogorov spectrum
+<DT><DD> 7.3 Applications: smoke, golf ball, atmospheric seeing
+</DL>
+
+<P><DT><DD> 8. <B>Applications</B> (student presentations)
+<DL>
+<DT><DD> Examples: climate, ocean, tsunami, tornadoes, planet atmospheres, solar wind, helioseismology, astrophysical accretion disks, examples of fluid instabilities, physics of baseball, hydrodynamical simulations of galaxy formation, drip paint, flying snakes, and many more.
+</DL>
+
+</DL>
+
+</TABLE>
+<p><hr><address>December 2024</address>
+</BODY>
+</HTML>	
